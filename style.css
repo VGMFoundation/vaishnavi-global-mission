@@ -166,3 +166,17 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .board-message-signoff{display:flex;flex-direction:column;gap:5px;margin-top:28px;padding-top:20px;border-top:1px solid #e4e9e5;color:var(--muted);font-size:14px}
 .board-message-signoff strong{font-family:Georgia,serif;font-size:21px;color:var(--ink)}
 @media(max-width:760px){.board-message-wrap{grid-template-columns:1fr;gap:22px}.board-message-copy{padding-left:20px}.board-message-copy>p{font-size:15px}}
+
+
+/* Individual messages and profiles for the two other Directors */
+.director-messages-grid{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.director-message-card{background:#fbfcf9;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:0 8px 28px rgba(20,59,54,.04)}
+.director-message-card h3{font-size:24px;margin:8px 0}
+.director-message-copy{border-left:3px solid var(--gold);padding:3px 0 3px 20px;margin-top:20px}
+.director-message-copy p{font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 16px}
+.director-message-signoff{display:flex;flex-direction:column;gap:4px;margin-top:22px;padding-top:17px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.director-message-signoff strong{font-family:Georgia,serif;font-size:20px;color:var(--ink)}
+.board-intro-note{max-width:760px;margin:0 auto 26px;text-align:center;color:var(--muted);font-size:13px}
+.board-grid-two{max-width:820px;margin:0 auto;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:760px){.director-messages-grid{grid-template-columns:1fr}.director-message-card{padding:24px}.board-grid-two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.board-grid-two{grid-template-columns:1fr}}
