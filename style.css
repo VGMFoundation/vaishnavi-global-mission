@@ -52,6 +52,7 @@ h3{font-size:19px}
 .director-card{background:#fbfcf9;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 8px 28px rgba(20,59,54,.04)}
 .director-founder{background:linear-gradient(145deg,#edf5ef,#fff);border-color:#cbded0}
 .director-monogram{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:800 20px Manrope;margin-bottom:20px}
+.director-photo{width:88px;height:88px;display:block;object-fit:cover;object-position:center 28%;border-radius:50%;border:3px solid #e5eee9;box-shadow:0 4px 14px rgba(20,59,54,.12);margin-bottom:20px}
 .director-kicker{font-size:10px;letter-spacing:1.8px;font-weight:800;color:var(--green);margin:0 0 8px}
 .director-card h3{margin:0 0 8px}
 .director-role{font-weight:800;color:var(--green);margin:0 0 14px}
