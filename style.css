@@ -29,13 +29,10 @@ h3{font-size:19px}
 .btn-primary{background:var(--green);color:#fff}
 .btn-primary:hover{background:var(--navy)}
 .btn-outline{border:1px solid #a9beb1;color:var(--navy);background:#ffffff90}
-.hero-art{height:340px;border-radius:28px;background:#dcebe0;position:relative;overflow:hidden;box-shadow:var(--shadow)}
-.sun{position:absolute;width:115px;height:115px;border-radius:50%;background:#e6bd69;right:16%;top:14%}
-.hill{position:absolute;bottom:-60px;width:120%;height:220px;border-radius:50% 50% 0 0}
-.hill-one{background:#8cb69a;left:-25%;transform:rotate(-8deg)}
-.hill-two{background:#477e66;left:25%;bottom:-105px;transform:rotate(9deg)}
-.people{position:absolute;z-index:2;left:20%;top:46%;font-size:45px;color:#fff;letter-spacing:12px}
-.art-caption{position:absolute;z-index:3;bottom:24px;left:28px;color:#fff;font:700 18px Manrope}
+.hero-visual{height:390px;margin:0;position:relative;overflow:hidden;border-radius:28px;background:#dcebe0;box-shadow:var(--shadow)}
+.hero-image{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.hero-visual::after{content:"";position:absolute;inset:48% 0 0;background:linear-gradient(transparent,rgba(12,54,42,.78))}
+.art-caption{position:absolute;z-index:2;bottom:22px;left:24px;right:24px;color:#fff;font:700 16px/1.4 Manrope,"Noto Sans Devanagari",sans-serif}
 .trust-strip{display:flex;justify-content:center;gap:9%;padding:23px 5%;background:var(--navy);color:#fff}
 .trust-strip div{display:flex;gap:12px;align-items:center}
 .trust-strip strong{color:#e8c16f;font:800 20px Manrope}
@@ -121,7 +118,7 @@ h3{font-size:19px}
 body.hindi{font-family:"Noto Sans Devanagari","DM Sans",sans-serif}
 body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"Noto Sans Devanagari",sans-serif;letter-spacing:0}
 @media(max-width:1180px){.site-header{flex-wrap:wrap}.nav{order:4;width:100%;justify-content:center}.language-toggle{margin-left:auto}}
-@media(max-width:760px){html{scroll-padding-top:88px}.site-header{padding:11px 5%;flex-wrap:wrap}.brand{max-width:75%}.menu-toggle{display:block;margin-left:auto}.language-toggle{order:2}.nav{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;padding:10px 0;gap:2px}.nav.open{display:flex}.nav a{padding:11px 12px;border-radius:8px}.nav a:hover{background:var(--mint)}.nav .nav-donate{border-radius:8px}.hero{grid-template-columns:1fr;padding:55px 7%;gap:30px}.hero-art{height:250px}.trust-strip{gap:12px;justify-content:space-around;flex-wrap:wrap}.trust-strip div{gap:7px}.trust-strip span{font-size:11px}.about-grid,.approach-section,.contact-section,.donate-section{grid-template-columns:1fr;gap:30px}.board-grid,.programme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vision-grid{grid-template-columns:1fr}.section{padding:60px 7%}.footer{padding:28px 7%;grid-template-columns:1fr;gap:22px}.footer small{display:block}.objectives-list{columns:1}}
+@media(max-width:760px){html{scroll-padding-top:88px}.site-header{padding:11px 5%;flex-wrap:wrap}.brand{max-width:75%}.menu-toggle{display:block;margin-left:auto}.language-toggle{order:2}.nav{display:none;order:3;width:100%;flex-direction:column;align-items:stretch;padding:10px 0;gap:2px}.nav.open{display:flex}.nav a{padding:11px 12px;border-radius:8px}.nav a:hover{background:var(--mint)}.nav .nav-donate{border-radius:8px}.hero{grid-template-columns:1fr;padding:55px 7%;gap:30px}.hero-visual{height:280px}.trust-strip{gap:12px;justify-content:space-around;flex-wrap:wrap}.trust-strip div{gap:7px}.trust-strip span{font-size:11px}.about-grid,.approach-section,.contact-section,.donate-section{grid-template-columns:1fr;gap:30px}.board-grid,.programme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.focus-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vision-grid{grid-template-columns:1fr}.section{padding:60px 7%}.footer{padding:28px 7%;grid-template-columns:1fr;gap:22px}.footer small{display:block}.objectives-list{columns:1}}
 @media(max-width:460px){.board-grid,.programme-grid,.focus-grid,.legal-grid{grid-template-columns:1fr}.hero-actions{flex-direction:column;align-items:stretch}.btn{text-align:center}.trust-strip{padding:18px 5%}.trust-strip div{width:42%}.brand-logo{width:48px;height:48px}.brand strong{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
