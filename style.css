@@ -201,3 +201,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .hero-slide-dot:focus-visible{outline:3px solid #fff;outline-offset:4px}
 @media (max-width:600px){.hero-slide-controls{right:16px;bottom:18px}.hero-slide-dot{width:8px;height:8px}.hero-slide-dot.is-active{width:21px}}
 @media (prefers-reduced-motion:reduce){.hero-slide{transition:none}}
+
+
+/* Larger hero slideshow: remove the former single-image treatment */
+@media(min-width:761px){.hero{grid-template-columns:.82fr 1.18fr;gap:42px;padding:64px 6% 62px}.hero-visual{height:520px}}
+@media(min-width:1181px){.hero-visual{height:560px}}
+@media(max-width:760px){.hero{padding:48px 6% 52px;gap:24px}.hero-visual{height:360px}}
+@media(max-width:460px){.hero-visual{height:320px}}
