@@ -39,6 +39,46 @@
     document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeMenu(); });
     document.addEventListener("click", (event) => { if (!nav.contains(event.target) && !menuToggle.contains(event.target)) closeMenu(); });
   }
+
+  const heroSlides = Array.from(document.querySelectorAll(".hero-slide"));
+  const heroDots = Array.from(document.querySelectorAll(".hero-slide-dot"));
+  if (heroSlides.length > 1 && heroDots.length === heroSlides.length) {
+    let activeSlide = 0;
+    let slideshowTimer;
+    const heroFigure = document.querySelector(".hero-visual");
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function showHeroSlide(index) {
+      activeSlide = (index + heroSlides.length) % heroSlides.length;
+      heroSlides.forEach((slide, i) => slide.classList.toggle("is-active", i === activeSlide));
+      heroDots.forEach((dot, i) => {
+        const active = i === activeSlide;
+        dot.classList.toggle("is-active", active);
+        dot.setAttribute("aria-pressed", String(active));
+      });
+    }
+    function stopHeroTimer() {
+      if (slideshowTimer) window.clearInterval(slideshowTimer);
+      slideshowTimer = undefined;
+    }
+    function startHeroTimer() {
+      stopHeroTimer();
+      if (!reducedMotion && !document.hidden) {
+        slideshowTimer = window.setInterval(() => showHeroSlide(activeSlide + 1), 5500);
+      }
+    }
+    heroDots.forEach((dot, i) => dot.addEventListener("click", () => {
+      showHeroSlide(i);
+      startHeroTimer();
+    }));
+    if (heroFigure) {
+      heroFigure.addEventListener("mouseenter", stopHeroTimer);
+      heroFigure.addEventListener("mouseleave", startHeroTimer);
+      heroFigure.addEventListener("focusin", stopHeroTimer);
+      heroFigure.addEventListener("focusout", startHeroTimer);
+    }
+    document.addEventListener("visibilitychange", () => document.hidden ? stopHeroTimer() : startHeroTimer());
+    startHeroTimer();
+  }
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 })();
