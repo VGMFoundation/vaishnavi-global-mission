@@ -126,3 +126,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 
 .legal-page{max-width:980px;margin:0 auto;min-height:60vh}.legal-page h1{font-size:clamp(34px,5vw,52px)}.legal-page h2{font-size:22px;margin-top:34px}.legal-page p{color:var(--muted);max-width:820px}.legal-page a{color:var(--green);text-decoration:underline}
+
+/* Accessibility and responsive refinement */
+.skip-link{position:absolute;left:14px;top:-60px;z-index:100;background:#fff;color:var(--navy);padding:10px 15px;border:2px solid var(--gold);border-radius:8px;font-weight:800}
+.skip-link:focus{top:12px}
+@media(min-width:761px) and (max-width:1180px){.site-header{gap:12px}.brand{max-width:250px}.nav{gap:7px}.nav a{font-size:11px;padding:6px 1px}.language-toggle{padding:8px 10px}}
+@media(min-width:761px) and (max-width:920px){.site-header{justify-content:center}.brand{max-width:none}.language-toggle{margin-left:0}.nav{order:5;flex-basis:100%;gap:12px}}
+@media(max-width:760px){.nav a:focus-visible{background:var(--mint)}.menu-toggle{min-width:44px;min-height:44px}.language-toggle{min-height:44px}}
