@@ -208,3 +208,12 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 @media(min-width:1181px){.hero-visual{height:560px}}
 @media(max-width:760px){.hero{padding:48px 6% 52px;gap:24px}.hero-visual{height:360px}}
 @media(max-width:460px){.hero-visual{height:320px}}
+
+
+/* Final hero slideshow layout refinement — preserve the existing first community image */
+.hero{grid-template-columns:.78fr 1.22fr;gap:clamp(28px,4vw,56px)}
+.hero-visual{height:clamp(440px,48vw,620px);min-height:440px;border-radius:26px}
+.hero-slide .hero-image{object-fit:cover;object-position:center center}
+.hero-slide-controls{left:22px;right:auto;bottom:22px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:26px;padding:48px 6% 52px}.hero-visual{height:clamp(360px,105vw,460px);min-height:360px;border-radius:22px}.hero-slide-controls{left:16px;bottom:16px}}
+@media(max-width:380px){.hero-visual{height:360px;min-height:360px}}
