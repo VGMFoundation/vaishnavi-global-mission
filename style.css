@@ -154,3 +154,15 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .founder-signoff{display:flex;flex-direction:column;gap:4px;margin-top:28px;padding-top:20px;border-top:1px solid #dce7df;color:var(--muted);font-size:14px}
 .founder-signoff strong{font-family:Georgia,serif;font-size:22px;color:var(--ink);margin-top:5px}
 @media(max-width:760px){.founder-message-wrap{grid-template-columns:1fr;gap:24px}.founder-message-heading{position:static}.founder-message-copy{padding-left:20px}.founder-message-copy>p{font-size:15px}}
+
+
+/* Board of Directors message */
+.board-message-section{background:#fff}
+.board-message-wrap{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:.72fr 1.5fr;gap:54px;align-items:start}
+.board-message-heading h2{font-size:clamp(28px,3.2vw,42px);line-height:1.18;margin:12px 0 18px}
+.board-message-heading>p:last-child{font-size:14px;color:var(--muted)}
+.board-message-copy{border-left:3px solid var(--gold,#c49a48);padding:4px 0 4px 30px}
+.board-message-copy>p{font-size:16px;line-height:1.85;color:var(--muted);margin:0 0 19px}
+.board-message-signoff{display:flex;flex-direction:column;gap:5px;margin-top:28px;padding-top:20px;border-top:1px solid #e4e9e5;color:var(--muted);font-size:14px}
+.board-message-signoff strong{font-family:Georgia,serif;font-size:21px;color:var(--ink)}
+@media(max-width:760px){.board-message-wrap{grid-template-columns:1fr;gap:22px}.board-message-copy{padding-left:20px}.board-message-copy>p{font-size:15px}}
