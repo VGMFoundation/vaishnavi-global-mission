@@ -247,3 +247,8 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .programme-highlights{grid-template-columns:minmax(0,1fr)}
   .programme-highlights .programme-card{padding:22px}
 }
+
+/* Activity photo */
+.programme-highlights .activity-photo-card{overflow:hidden}
+.programme-highlights .activity-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin:0 0 18px}
+@media(max-width:600px){.programme-highlights .activity-photo{aspect-ratio:16/9}}
