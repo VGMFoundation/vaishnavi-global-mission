@@ -27,11 +27,12 @@
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
 <a class="brand" href="index.html"><img class="brand-logo" src="logo.png" alt="VGM Foundation logo"><span><strong>Vaishnavi Global Mission Foundation</strong><small>A Section 8 Company</small></span></a>
-<button class="lang-switch" id="lang" type="button">हिन्दी</button>
+<button class="lang-switch language-toggle" id="language-toggle" type="button" aria-label="Switch language to Hindi">हिन्दी</button>
 </header>
-<main>
+<main id="main-content">
 <section class="moa-hero">
 <p class="eyebrow">INSTITUTIONAL FOUNDATION · TRANSPARENCY · PUBLIC BENEFIT</p>
 <h1 data-en="Our Registered Objects & Supporting Provisions" data-hi="हमारे पंजीकृत उद्देश्य एवं सहायक प्रावधान">Our Registered Objects & Supporting Provisions</h1>
@@ -77,15 +78,6 @@
 </div>
 </main>
 <footer class="footer"><div class="footer-brand"><img class="footer-logo" src="logo-full.png" alt="Vaishnavi Global Mission Foundation"><strong>Vaishnavi Global Mission Foundation</strong><p>Serving Humanity, Shaping Tomorrow</p></div><div class="footer-links"><a href="index.html">Home</a><a href="index.html#focus">Focus Areas</a><a href="index.html#contact">Contact</a><a href="mailto:vaishnaviglobalngo@gmail.com">Email us</a></div><small>© <span id="year"></span> Vaishnavi Global Mission Foundation. All rights reserved.</small></footer>
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
-let language='en';
-document.getElementById('lang').addEventListener('click',function(){
- language=language==='en'?'hi':'en';
- document.documentElement.lang=language;
- document.querySelectorAll('[data-en][data-hi]').forEach(function(el){el.textContent=el.getAttribute('data-'+language);});
- this.textContent=language==='en'?'हिन्दी':'English';
-});
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>
