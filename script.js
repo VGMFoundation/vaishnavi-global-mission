@@ -8,7 +8,7 @@
     document.documentElement.lang = nextLanguage;
     document.body.classList.toggle("hindi", nextLanguage === "hi");
     document.querySelectorAll("[data-en][data-hi]").forEach((element) => {
-      element.innerHTML = element.dataset[nextLanguage] || element.dataset.en || "";
+      element.textContent = element.dataset[nextLanguage] || element.dataset.en || "";
     });
     if (languageToggle) {
       languageToggle.textContent = nextLanguage === "en" ? "हिन्दी" : "English";
