@@ -26,17 +26,26 @@
   function closeMenu() {
     if (!nav || !menuToggle) return;
     nav.classList.remove("open");
+    menuToggle.textContent = "☰";
     menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Open navigation menu");
+    menuToggle.setAttribute("aria-label", document.documentElement.lang === "hi" ? "नेविगेशन मेन्यू खोलें" : "Open navigation menu");
   }
   if (menuToggle && nav) {
     menuToggle.addEventListener("click", () => {
       const isOpen = nav.classList.toggle("open");
+      menuToggle.textContent = isOpen ? "×" : "☰";
       menuToggle.setAttribute("aria-expanded", String(isOpen));
-      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+      menuToggle.setAttribute("aria-label", isOpen
+        ? (document.documentElement.lang === "hi" ? "नेविगेशन मेन्यू बंद करें" : "Close navigation menu")
+        : (document.documentElement.lang === "hi" ? "नेविगेशन मेन्यू खोलें" : "Open navigation menu"));
     });
     nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
-    document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeMenu(); });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && nav.classList.contains("open")) {
+        closeMenu();
+        menuToggle.focus();
+      }
+    });
     document.addEventListener("click", (event) => { if (!nav.contains(event.target) && !menuToggle.contains(event.target)) closeMenu(); });
   }
 
