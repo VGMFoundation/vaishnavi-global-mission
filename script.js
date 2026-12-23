@@ -14,6 +14,12 @@
       languageToggle.textContent = nextLanguage === "en" ? "हिन्दी" : "English";
       languageToggle.setAttribute("aria-label", nextLanguage === "en" ? "Switch language to Hindi" : "Switch language to English");
     }
+    if (menuToggle) {
+      const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+      menuToggle.setAttribute("aria-label", nextLanguage === "hi"
+        ? (isOpen ? "नेविगेशन मेन्यू बंद करें" : "नेविगेशन मेन्यू खोलें")
+        : (isOpen ? "Close navigation menu" : "Open navigation menu"));
+    }
     try { localStorage.setItem("vgm-language", nextLanguage); } catch (error) {}
   }
   let savedLanguage = "en";
