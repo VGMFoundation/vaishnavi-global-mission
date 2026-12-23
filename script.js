@@ -8,7 +8,14 @@
     document.documentElement.lang = nextLanguage;
     document.body.classList.toggle("hindi", nextLanguage === "hi");
     document.querySelectorAll("[data-en][data-hi]").forEach((element) => {
-      element.textContent = element.dataset[nextLanguage] || element.dataset.en || "";
+      const translatedText = element.dataset[nextLanguage] || element.dataset.en || "";
+      if (element.matches(".hero-content h1")) {
+        // Only the fixed, authored hero heading contains intentional span markup.
+        element.innerHTML = translatedText;
+      } else {
+        // All other content, including API-supplied activity text, stays plain text.
+        element.textContent = translatedText;
+      }
     });
     if (languageToggle) {
       languageToggle.textContent = nextLanguage === "en" ? "हिन्दी" : "English";
