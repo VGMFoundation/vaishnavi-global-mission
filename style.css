@@ -447,3 +447,65 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-board-card { transition: none; }
   .vgmf-board-card:hover { transform: none; }
 }
+
+
+/* Refined premium homepage hero */
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 12% 12%, rgba(217,168,78,.13), transparent 34%),
+    linear-gradient(118deg, #f8faf5 0%, #edf5ef 54%, #e5f0e8 100%);
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 420px;
+  height: 420px;
+  left: -245px;
+  bottom: -285px;
+  border: 1px solid rgba(40,116,92,.13);
+  border-radius: 50%;
+  box-shadow: 0 0 0 38px rgba(40,116,92,.025), 0 0 0 78px rgba(40,116,92,.02);
+}
+.hero-content { position: relative; z-index: 1; max-width: 650px; }
+.hero-origin {
+  display: inline-flex;
+  margin: 0 0 10px;
+  padding: 7px 11px;
+  border: 1px solid rgba(40,116,92,.16);
+  border-radius: 999px;
+  background: rgba(255,255,255,.68);
+  color: #557267;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.25px;
+  line-height: 1.5;
+}
+.hero h1 { max-width: 650px; font-size: clamp(38px, 5.1vw, 66px); line-height: 1.12; }
+.hero-highlight {
+  color: var(--green);
+  text-decoration: underline;
+  text-decoration-color: rgba(217,168,78,.75);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 7px;
+}
+.hero-copy { max-width: 560px; font-size: clamp(15px, 1.25vw, 17px); line-height: 1.85; }
+.hero-visual {
+  border: 7px solid rgba(255,255,255,.76);
+  box-shadow: 0 24px 65px rgba(20,59,54,.16);
+}
+.hero-slide .hero-image { transition: transform 7s ease; }
+.hero-slide.is-active .hero-image { transform: scale(1.045); }
+.hero-slide-controls { padding: 9px 12px; border-radius: 999px; background: rgba(14,48,39,.3); backdrop-filter: blur(8px); }
+@media (max-width: 760px) {
+  .hero { padding-top: 42px; }
+  .hero-origin { font-size: 8px; letter-spacing: .8px; }
+  .hero h1 { font-size: clamp(36px, 10vw, 48px); }
+  .hero-visual { border-width: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide .hero-image, .hero-slide.is-active .hero-image { transition: none; transform: none; }
+}
