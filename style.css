@@ -586,3 +586,65 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .about-grid>div{padding-left:18px}
   .mission-card{padding:26px}
 }
+
+
+/* ===== Programme areas: accurate status and premium card system ===== */
+.programmes-section{background:linear-gradient(180deg,#f7faf7 0%,#fff 100%)}
+.programmes-section>.section-heading{max-width:900px;margin-left:auto;margin-right:auto}
+.programmes-section>.section-heading h2{font-size:clamp(30px,4vw,46px)}
+.programme-grid:not(.programme-highlights){
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.programmes-section .programme-card{
+  position:relative;
+  min-height:225px;
+  padding:26px 24px 22px;
+  border:1px solid #e0e9e2;
+  border-radius:17px;
+  background:linear-gradient(150deg,#fff 0%,#fbfdfb 100%);
+  box-shadow:0 8px 26px rgba(20,59,54,.045);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.programmes-section .programme-card:hover{
+  transform:translateY(-4px);
+  border-color:#c7d9cb;
+  box-shadow:0 16px 34px rgba(20,59,54,.09);
+}
+.programmes-section .programme-card>span{
+  width:42px;height:42px;
+  border-radius:12px;
+  background:#edf5ef;
+  color:var(--green);
+  font-size:13px;
+}
+.programmes-section .programme-card h3{font-size:18px;line-height:1.35;margin:18px 0 10px}
+.programmes-section .programme-card p{font-size:13px;line-height:1.75;color:#607168;margin-bottom:18px}
+.programmes-section .programme-card small{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:6px 10px;
+  border-radius:999px;
+  background:#f5f1e7;
+  color:#866b35;
+  font-size:10px;
+  letter-spacing:.35px;
+  text-transform:none;
+}
+.programme-disclaimer{
+  max-width:1000px;
+  margin:30px auto 26px;
+  padding:18px 22px;
+  border-left:3px solid var(--gold);
+  border-radius:0 12px 12px 0;
+  background:#fbf8ef;
+  line-height:1.8;
+}
+@media(max-width:900px){
+  .programme-grid:not(.programme-highlights){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  .programme-grid:not(.programme-highlights){grid-template-columns:1fr}
+  .programmes-section .programme-card{min-height:0;padding:23px}
+}
