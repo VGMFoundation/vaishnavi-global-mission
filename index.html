@@ -273,6 +273,14 @@
         <p data-en="Highlights from completed activities and initiatives. New programme updates will be added here as they take place." data-hi="पूर्ण गतिविधियों और पहलों की झलकियाँ। नए कार्यक्रम आयोजित होने पर उनकी जानकारी यहाँ जोड़ी जाएगी।">Highlights from completed activities and initiatives. New programme updates will be added here as they take place.</p>
       </div>
             <div class="programme-disclaimer"><strong data-en="Current status:" data-hi="वर्तमान स्थिति:">Current status:</strong> <span data-en="The Foundation works across these programme themes and continues to develop and expand its activities. Specific project details and verified outcomes will be shared as they become available." data-hi="फाउंडेशन इन सभी कार्यक्रम क्षेत्रों में कार्य करता है और अपनी गतिविधियों का विकास एवं विस्तार जारी रखता है। विशिष्ट परियोजनाओं और सत्यापित परिणामों का विवरण उपलब्ध होने पर साझा किया जाएगा।">The Foundation works across these programme themes and continues to develop and expand its activities. Specific project details and verified outcomes will be shared as they become available.</span></div>
+      <div class="section-heading activity-live-heading">
+        <h3 data-en="Latest Activity Updates" data-hi="गतिविधियों की नवीनतम जानकारी">Latest Activity Updates</h3>
+      </div>
+      <p id="vgmf-live-activities-status" class="programme-disclaimer" role="status" aria-live="polite" data-en="Loading activity updates…" data-hi="गतिविधियों की जानकारी लोड हो रही है…">Loading activity updates…</p>
+      <div id="vgmf-live-activities" class="programme-grid programme-highlights" aria-live="polite" aria-busy="true"></div>
+      <div class="section-heading activity-live-heading">
+        <h3 data-en="Earlier Activity Highlight" data-hi="पूर्व गतिविधि की झलक">Earlier Activity Highlight</h3>
+      </div>
       <div class="programme-grid programme-highlights">
         <article class="programme-card activity-photo-card"><img class="activity-photo" src="assets/IMG-20261028-WA0189.jpg" alt="Participants at the computer training programme and certificate distribution, June 2025" loading="lazy"><h3 data-en="Computer Training & Digital Literacy" data-hi="कंप्यूटर प्रशिक्षण एवं डिजिटल साक्षरता">Computer Training & Digital Literacy</h3><p data-en="In June 2025, the Foundation conducted a computer training programme to build practical digital skills. A certificate distribution ceremony recognised participants on completion of the training." data-hi="जून 2025 में फाउंडेशन द्वारा व्यावहारिक डिजिटल कौशल विकसित करने के लिए कंप्यूटर प्रशिक्षण कार्यक्रम आयोजित किया गया। प्रशिक्षण पूरा होने पर प्रतिभागियों को प्रमाण-पत्र वितरित किए गए।">In June 2025, the Foundation conducted a computer training programme to build practical digital skills. A certificate distribution ceremony recognised participants on completion of the training.</p><small data-en="Completed activity • June 2025" data-hi="पूर्ण गतिविधि • जून 2025">Completed activity • June 2025</small></article>
       </div>
@@ -457,5 +465,154 @@
     <small>© <span id="year"></span> Vaishnavi Global Mission Foundation. <span data-en="All rights reserved." data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span></small>
   </footer>
   <script src="script.js"></script>
+  <script>
+  (() => {
+    "use strict";
+
+    const API_URL = "https://vgmfoundation-api.vaishnaviglobalngo.workers.dev/api/public/activities";
+    const grid = document.getElementById("vgmf-live-activities");
+    const status = document.getElementById("vgmf-live-activities-status");
+    if (!grid || !status) return;
+
+    const messages = {
+      loading: ["Loading activity updates…", "गतिविधियों की जानकारी लोड हो रही है…"],
+      empty: ["No new activity updates are available at the moment. Please check again soon.", "फिलहाल कोई नई गतिविधि उपलब्ध नहीं है। कृपया कुछ समय बाद फिर देखें।"],
+      error: ["Activity updates could not be loaded right now. Please visit again later.", "गतिविधियों की जानकारी अभी लोड नहीं हो सकी। कृपया बाद में फिर देखें।"]
+    };
+
+    const currentLanguageIndex = () =>
+      document.documentElement.lang.toLowerCase().startsWith("hi") ? 1 : 0;
+
+    let statusType = "loading";
+    function setStatus(type) {
+      statusType = type;
+      const languageIndex = currentLanguageIndex();
+      status.textContent = messages[type][languageIndex];
+      status.hidden = false;
+    }
+
+    function textValue(value) {
+      return typeof value === "string" ? value.trim() : "";
+    }
+
+    function makeText(tag, en, hi, className) {
+      const element = document.createElement(tag);
+      if (className) element.className = className;
+      element.dataset.en = en;
+      element.dataset.hi = hi || en;
+      element.textContent = currentLanguageIndex() === 1 ? (hi || en) : en;
+      return element;
+    }
+
+    function safeImageUrl(value) {
+      try {
+        const url = new URL(value);
+        return url.protocol === "https:" ? url.href : "";
+      } catch (_) {
+        return "";
+      }
+    }
+
+    function renderActivity(activity) {
+      const card = document.createElement("article");
+      card.className = "programme-card activity-photo-card";
+
+      const titleEn = textValue(activity.title_en || activity.title || activity.name);
+      const titleHi = textValue(activity.title_hi) || titleEn;
+      const descriptionEn = textValue(activity.description_en || activity.description);
+      const descriptionHi = textValue(activity.description_hi) || descriptionEn;
+      const date = textValue(activity.activity_date || activity.date);
+      const dateLabelEn = date ? "Activity date • " + date : "VGMF activity";
+      const dateLabelHi = date ? "गतिविधि की तारीख • " + date : "VGMF गतिविधि";
+
+      const photos = Array.isArray(activity.photos) ? activity.photos : [];
+      const validPhotos = photos.map(photo => ({
+        url: safeImageUrl(photo && (photo.image_url || photo.url)),
+        altEn: textValue(photo && (photo.alt_en || photo.alt || photo.caption_en)) || titleEn,
+        altHi: textValue(photo && (photo.alt_hi || photo.caption_hi)) || titleHi
+      })).filter(photo => photo.url);
+
+      if (validPhotos.length) {
+        const gallery = document.createElement("div");
+        gallery.className = "activity-photo-gallery";
+        validPhotos.forEach((photo, index) => {
+          const image = document.createElement("img");
+          image.className = "activity-photo";
+          image.src = photo.url;
+          image.alt = currentLanguageIndex() === 1 ? photo.altHi : photo.altEn;
+          image.dataset.altEn = photo.altEn;
+          image.dataset.altHi = photo.altHi;
+          image.loading = "lazy";
+          image.decoding = "async";
+          if (index > 0) image.classList.add("activity-photo-secondary");
+          gallery.appendChild(image);
+        });
+        card.appendChild(gallery);
+      }
+
+      if (titleEn) card.appendChild(makeText("h3", titleEn, titleHi));
+      if (descriptionEn || descriptionHi) {
+        card.appendChild(makeText("p", descriptionEn, descriptionHi));
+      }
+      card.appendChild(makeText("small", dateLabelEn, dateLabelHi));
+      return card;
+    }
+
+    async function loadActivities() {
+      setStatus("loading");
+      grid.setAttribute("aria-busy", "true");
+      try {
+        const response = await fetch(API_URL, {
+          method: "GET",
+          headers: { "Accept": "application/json" },
+          cache: "no-store"
+        });
+        if (!response.ok) throw new Error("Activity API request failed");
+        const payload = await response.json();
+        const activities = Array.isArray(payload)
+          ? payload
+          : (Array.isArray(payload.activities) ? payload.activities : []);
+
+        const published = activities.filter(activity =>
+          activity && (!activity.status || String(activity.status).toLowerCase() === "published")
+        );
+
+        grid.replaceChildren();
+        published.forEach(activity => grid.appendChild(renderActivity(activity)));
+
+        if (published.length) {
+          status.hidden = true;
+        } else {
+          setStatus("empty");
+        }
+      } catch (error) {
+        console.error("VGMF activity updates:", error);
+        grid.replaceChildren();
+        setStatus("error");
+      } finally {
+        grid.setAttribute("aria-busy", "false");
+      }
+    }
+
+    document.getElementById("language-toggle")?.addEventListener("click", () => {
+      window.setTimeout(() => {
+        if (!grid.children.length) {
+          setStatus(statusType);
+          return;
+        }
+        grid.querySelectorAll("[data-en][data-hi]").forEach(element => {
+          element.textContent = currentLanguageIndex() === 1
+            ? element.dataset.hi : element.dataset.en;
+        });
+        grid.querySelectorAll("img.activity-photo[data-alt-en]").forEach(image => {
+          image.alt = currentLanguageIndex() === 1
+            ? image.dataset.altHi : image.dataset.altEn;
+        });
+      }, 0);
+    });
+
+    loadActivities();
+  })();
+  </script>
 </body>
 </html>
