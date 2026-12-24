@@ -408,7 +408,26 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   font-size: 30px;
   font-weight: 800;
 }
-.vgmf-board-photo {\n  display: block;\n  width: 112px;\n  height: 112px;\n  margin: 0 auto 18px;\n  object-fit: cover;\n  border: 3px solid #fff;\n  outline: 1px solid #cbdccf;\n  border-radius: 50%;\n}\n.vgmf-board-bio { margin-top: 10px !important; color: var(--muted) !important; font-size: 13px !important; font-weight: 400 !important; line-height: 1.6; }\n.vgmf-board-card h4 {
+.vgmf-board-photo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 18px;
+  object-fit: cover;
+  object-position: center 28%;
+  border: 3px solid #fff;
+  outline: 1px solid #cbdccf;
+  border-radius: 50%;
+  box-shadow: 0 5px 16px rgba(20,59,54,.14);
+}
+.vgmf-board-bio {
+  margin-top: 10px !important;
+  color: var(--muted) !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.6;
+}
+.vgmf-board-card h4 {
   margin: 0 0 7px;
   color: var(--navy);
   font-size: 18px;
@@ -439,8 +458,8 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 @media (max-width: 460px) {
   .vgmf-board-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .vgmf-board-card { padding: 20px 9px; }
-  .vgmf-board-placeholder { width: 82px; height: 82px; font-size: 23px; }
-  .vgmf-board-card h4 { font-size: 14px; }
+  .vgmf-board-placeholder, .vgmf-board-photo { width: 92px; height: 92px; }
+  .vgmf-board-card h4 { font-size: 15px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .vgmf-board-card { transition: none; }
