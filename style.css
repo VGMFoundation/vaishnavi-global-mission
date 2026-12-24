@@ -1892,9 +1892,9 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   font-weight: 650;
 }
 .vgmf-message-organisation {
-  width: min(100%, 230px);
+  width: min(100%, 300px);
   color: #edf4ef;
   font-size: 13px;
   line-height: 1.6;
-  text-align: center;
+  text-align: left;
 }
