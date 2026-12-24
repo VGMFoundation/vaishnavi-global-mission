@@ -1517,3 +1517,41 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   border-radius: 4px !important;
   background: linear-gradient(90deg, #28745c 0%, #b99a52 100%) !important;
 }
+
+
+/* Keep the complete name and designation in a dedicated column beside the portrait */
+.vgmf-board-card .vgmf-board-heading {
+  margin-left: 132px;
+  min-width: 0;
+  text-align: left;
+}
+.vgmf-board-card .vgmf-board-name {
+  display: block;
+  width: 100%;
+  margin: 1px 0 0;
+  line-height: 1.35;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.vgmf-board-card .vgmf-board-inline-designation {
+  display: inline;
+  white-space: nowrap;
+}
+.vgmf-board-card .vgmf-board-name-rule {
+  display: block !important;
+  width: 52px !important;
+  height: 3px !important;
+  margin: 8px 0 9px !important;
+  border-radius: 4px !important;
+  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%) !important;
+}
+.vgmf-board-card .vgmf-board-bio {
+  clear: none;
+  margin-top: 0 !important;
+}
+@media (max-width: 420px) {
+  .vgmf-board-card .vgmf-board-heading {
+    margin-left: 102px;
+  }
+}
