@@ -162,7 +162,8 @@
         name.textContent = language === "hi" ? (member.name_hi || member.name_en || "") : (member.name_en || member.name_hi || "");
         card.appendChild(name);
         const designation = document.createElement("p");
-        designation.textContent = member.designation || "";
+        const roleHi = {Chairman:"अध्यक्ष", "Vice Chairman":"उपाध्यक्ष", "Managing Director":"प्रबंध निदेशक", Director:"निदेशक", Secretary:"सचिव", Treasurer:"कोषाध्यक्ष", "Executive Director":"कार्यकारी निदेशक", "Additional Director":"अतिरिक्त निदेशक"};
+        designation.textContent = language === "hi" ? (roleHi[member.designation] || member.designation || "") : (member.designation || "");
         card.appendChild(designation);
         const bioValue = language === "hi" ? (member.bio_hi || member.bio_en) : (member.bio_en || member.bio_hi);
         if (bioValue) {
