@@ -376,7 +376,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 .vgmf-board-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 260px));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 260px));
   justify-content: center;
   gap: 24px;
 }
@@ -408,7 +408,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   font-size: 30px;
   font-weight: 800;
 }
-.vgmf-board-card h4 {
+.vgmf-board-photo {\n  display: block;\n  width: 112px;\n  height: 112px;\n  margin: 0 auto 18px;\n  object-fit: cover;\n  border: 3px solid #fff;\n  outline: 1px solid #cbdccf;\n  border-radius: 50%;\n}\n.vgmf-board-bio { margin-top: 10px !important; color: var(--muted) !important; font-size: 13px !important; font-weight: 400 !important; line-height: 1.6; }\n.vgmf-board-card h4 {
   margin: 0 0 7px;
   color: var(--navy);
   font-size: 18px;
