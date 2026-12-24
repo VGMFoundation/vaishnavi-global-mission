@@ -1861,3 +1861,41 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-message-signature { text-align: right; }
   .vgmf-message-role { text-align: right; }
 }
+
+
+/* Founder message label underline and formal three-line sign-off */
+.vgmf-message-heading .vgmf-kicker {
+  position: relative;
+  padding-bottom: 10px;
+  text-decoration: none;
+}
+.vgmf-message-heading .vgmf-kicker::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 76px;
+  height: 2px;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(216,189,124,.35), #d8bd7c, rgba(216,189,124,.35));
+}
+.vgmf-message-signoff {
+  gap: 2px;
+}
+.vgmf-message-signature {
+  margin-bottom: 4px;
+}
+.vgmf-message-role {
+  color: #dfc58e;
+  font-weight: 650;
+}
+.vgmf-message-organisation {
+  color: #edf4ef;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: right;
+}
+@media (max-width: 760px) {
+  .vgmf-message-organisation { text-align: right; }
+}
