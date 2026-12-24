@@ -1760,3 +1760,104 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 @media (prefers-reduced-motion: reduce) {
   .vgmf-founder-image { transition: none; }
 }
+
+
+/* Founder message: one unified premium panel with a right-aligned sign-off */
+.vgmf-founder-message {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 1120px;
+  margin: 32px auto 76px;
+  padding: clamp(28px, 4.2vw, 52px);
+  border: 1.5px solid #b99a52;
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 8% 0%, rgba(255,255,255,.085), transparent 42%),
+    linear-gradient(128deg, #103d31 0%, #1b5a44 58%, #174a3a 100%);
+  box-shadow: 0 22px 52px rgba(18,63,50,.17), inset 0 0 0 4px rgba(185,154,82,.07);
+}
+.vgmf-message-heading {
+  width: 100%;
+  text-align: center;
+  margin: 0 0 24px;
+}
+.vgmf-message-heading .vgmf-kicker {
+  display: inline-block;
+  color: #e1c98e;
+  letter-spacing: 1.8px;
+}
+.vgmf-message-heading h3 {
+  max-width: 760px;
+  margin: 13px auto 0;
+  color: #fff;
+  font-size: clamp(25px, 3vw, 36px);
+  line-height: 1.28;
+  text-wrap: balance;
+}
+.vgmf-message-copy {
+  width: 100%;
+  padding: 24px 0 0;
+  border: 0;
+  border-top: 1px solid rgba(214,183,111,.72);
+}
+.vgmf-message-copy p {
+  margin: 0 0 18px;
+  color: #edf4ef;
+  font-size: 15px;
+  line-height: 1.95;
+  text-align: justify;
+  text-justify: inter-word;
+}
+.vgmf-message-copy p:last-child { margin-bottom: 0; }
+.vgmf-message-signoff {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  width: 100%;
+  margin-top: 30px;
+  text-align: right;
+}
+.vgmf-message-signature {
+  display: block;
+  width: min(100%, 230px);
+  margin: 0 0 7px;
+  padding-top: 12px;
+  border-top: 1.5px solid #d8bd7c;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: right;
+}
+.vgmf-message-signature::before { content: none; display: none; }
+.vgmf-message-role {
+  color: #dfc58e;
+  font-size: 13px;
+  line-height: 1.6;
+  text-align: right;
+}
+@media (max-width: 760px) {
+  .vgmf-founder-message {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 24px auto 56px;
+    padding: 27px 22px;
+    border-radius: 20px;
+  }
+  .vgmf-message-heading { margin-bottom: 20px; text-align: center; }
+  .vgmf-message-copy {
+    padding: 20px 0 0;
+    border: 0;
+    border-top: 1px solid rgba(214,183,111,.72);
+  }
+  .vgmf-message-copy p { text-align: left; }
+  .vgmf-message-signoff {
+    align-items: flex-end;
+    margin-top: 26px;
+    text-align: right;
+  }
+  .vgmf-message-signature { text-align: right; }
+  .vgmf-message-role { text-align: right; }
+}
