@@ -1491,3 +1491,18 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   border-radius: 3px;
   background: linear-gradient(90deg, #28745c 0%, #b99a52 100%);
 }
+
+
+/* Ensure the Board member name accent is visibly rendered below the complete name and designation */
+.vgmf-board-card .vgmf-board-name::after {
+  content: "" !important;
+  display: block !important;
+  width: 52px !important;
+  height: 3px !important;
+  margin: 8px 0 9px !important;
+  border: 0 !important;
+  border-radius: 4px !important;
+  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%) !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
