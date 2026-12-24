@@ -957,3 +957,104 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .policy-header{align-items:flex-start;flex-wrap:wrap}
   .policy-header-actions{margin-left:auto}
 }
+
+/* Premium, scalable Board of Directors cards */
+.vgmf-board-section { max-width: 1180px; }
+.vgmf-board-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  align-items: stretch;
+  gap: clamp(18px, 2.2vw, 28px);
+}
+.vgmf-board-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px clamp(20px, 2.4vw, 30px) 28px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdfb 100%);
+  border: 1px solid #e2ebe3;
+  border-radius: 22px;
+  box-shadow: 0 12px 34px rgba(20,59,54,.065);
+}
+.vgmf-board-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  background: linear-gradient(90deg, #28745c, #d9a84e);
+}
+.vgmf-board-card:hover {
+  border-color: #cbded0;
+  box-shadow: 0 18px 42px rgba(20,59,54,.12);
+}
+.vgmf-board-photo, .vgmf-board-placeholder {
+  width: 116px;
+  height: 116px;
+  flex: 0 0 116px;
+  margin: 2px auto 20px;
+}
+.vgmf-board-photo {
+  object-position: center 28%;
+  outline: 3px solid #edf4ee;
+  outline-offset: 3px;
+  border: 3px solid #fff;
+  box-shadow: 0 8px 22px rgba(20,59,54,.15);
+}
+.vgmf-board-placeholder {
+  font-size: 30px;
+  outline: 3px solid #edf4ee;
+  outline-offset: 3px;
+}
+.vgmf-board-card h4 {
+  width: 100%;
+  margin: 0 0 8px;
+  color: #143b36;
+  font-family: Manrope, "Noto Sans Devanagari", sans-serif;
+  font-size: clamp(18px, 1.5vw, 21px);
+  font-weight: 800;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.vgmf-board-card .vgmf-board-designation {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 29px;
+  margin: 0 0 15px;
+  padding: 5px 13px;
+  border: 1px solid #efe4c9;
+  border-radius: 999px;
+  background: #fbf7ed;
+  color: #8d6b2f;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+.vgmf-board-card .vgmf-board-bio {
+  width: 100%;
+  margin: 0 !important;
+  padding-top: 15px;
+  border-top: 1px solid #e9eee9;
+  color: #63736d !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+  line-height: 1.75;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  .vgmf-board-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 16px;
+  }
+  .vgmf-board-card { padding: 27px 20px 24px; }
+}
+@media (max-width: 540px) {
+  .vgmf-board-grid { grid-template-columns: minmax(0, 1fr); }
+  .vgmf-board-card { max-width: 420px; width: 100%; margin-inline: auto; }
+  .vgmf-board-photo, .vgmf-board-placeholder { width: 108px; height: 108px; flex-basis: 108px; }
+}
