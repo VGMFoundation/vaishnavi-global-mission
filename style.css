@@ -1899,3 +1899,35 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   line-height: 1.6;
   text-align: center;
 }
+
+/* Final founder sign-off alignment: one shared centered text block */
+.vgmf-message-signoff {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: min(100%, max-content);
+  max-width: 100%;
+  margin-left: auto;
+  text-align: center;
+}
+.vgmf-message-signature,
+.vgmf-message-role,
+.vgmf-message-organisation {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.vgmf-message-signature {
+  text-align: right;
+}
+.vgmf-message-role,
+.vgmf-message-organisation {
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .vgmf-message-signoff {
+    width: min(100%, max-content);
+    margin-left: auto;
+    margin-right: 0;
+  }
+}
