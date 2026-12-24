@@ -1358,3 +1358,50 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   }
   .vgmf-board-card .vgmf-board-bio { font-size: 11px !important; }
 }
+
+
+/* Board cards: keep the director details beside the portrait and let the bio use the full width below */
+.vgmf-board-card {
+  grid-template-columns: 112px minmax(0, 1fr);
+  grid-template-rows: auto auto auto;
+  column-gap: 20px;
+  row-gap: 8px;
+}
+.vgmf-board-photo,
+.vgmf-board-placeholder {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+}
+.vgmf-board-card h4 {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+}
+.vgmf-board-card .vgmf-board-designation {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+}
+.vgmf-board-card .vgmf-board-bio {
+  grid-column: 1 / -1;
+  grid-row: 3;
+  margin: 8px 0 0 !important;
+  padding: 12px 0 0;
+  border-top: 1px solid #e9eee9;
+  line-height: 1.7;
+}
+@media (max-width: 420px) {
+  .vgmf-board-card {
+    grid-template-columns: 88px minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    column-gap: 14px;
+  }
+  .vgmf-board-photo,
+  .vgmf-board-placeholder {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .vgmf-board-card h4 { grid-column: 2; grid-row: 1; }
+  .vgmf-board-card .vgmf-board-designation { grid-column: 2; grid-row: 2; }
+  .vgmf-board-card .vgmf-board-bio { grid-column: 1 / -1; grid-row: 3; }
+}
