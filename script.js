@@ -126,7 +126,7 @@
       if (bio) bio.textContent = pick(f.bio_en, f.bio_hi);
       if (heading) heading.textContent = pick(f.message_heading_en, f.message_heading_hi);
       if (signature) signature.textContent = pick(f.message_signature_en, f.message_signature_hi);
-      if (role) role.textContent = pick(f.message_role_en, f.message_role_hi);
+      if (role) role.textContent = pick(f.message_role_en, f.message_role_hi).replace(/,\\s*VGMF$/i, "");
       if (copy) {
         copy.replaceChildren();
         String(pick(f.message_en, f.message_hi)).split(/\n\s*\n/).filter(Boolean).forEach((paragraph) => {
