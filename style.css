@@ -1934,3 +1934,18 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-message-role,
   .vgmf-message-organisation { text-align: center; }
 }
+
+
+/* Improve bilingual Founder Message label readability, especially Hindi */
+.vgmf-message-heading .vgmf-kicker {
+  font-size: clamp(14px, 1.15vw, 16px);
+  letter-spacing: .35px;
+  line-height: 1.55;
+  font-weight: 800;
+}
+@media (max-width: 760px) {
+  .vgmf-message-heading .vgmf-kicker {
+    font-size: 14px;
+    letter-spacing: .2px;
+  }
+}
