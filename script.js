@@ -129,7 +129,7 @@
       if (role) role.textContent = pick(f.message_role_en, f.message_role_hi);
       if (copy) {
         copy.replaceChildren();
-        String(pick(f.message_en, f.message_hi)).split(/\\n\\s*\\n/).filter(Boolean).forEach((paragraph) => {
+        String(pick(f.message_en, f.message_hi)).split(/\n\s*\n/).filter(Boolean).forEach((paragraph) => {
           const p = document.createElement("p");
           p.textContent = paragraph;
           copy.appendChild(p);
@@ -150,7 +150,7 @@
           img.loading = "lazy";
           card.appendChild(img);
         } else {
-          const initials = String(member.name_en || member.name_hi || "?").trim().split(/\\s+/).slice(0, 2).map(x => x[0] || "").join("").toUpperCase();
+          const initials = String(member.name_en || member.name_hi || "?").trim().split(/\s+/).slice(0, 2).map(x => x[0] || "").join("").toUpperCase();
           const placeholder = document.createElement("div");
           placeholder.className = "vgmf-board-placeholder";
           placeholder.setAttribute("role", "img");
