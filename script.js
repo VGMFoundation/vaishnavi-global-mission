@@ -170,7 +170,10 @@
         nameRule.className = "vgmf-board-name-rule";
         nameRule.setAttribute("aria-hidden", "true");
         name.appendChild(nameRule);
-        card.appendChild(name);
+        const heading = document.createElement("div");
+        heading.className = "vgmf-board-heading";
+        heading.appendChild(name);
+        card.appendChild(heading);
         const bioValue = language === "hi" ? (member.bio_hi || member.bio_en) : (member.bio_en || member.bio_hi);
         if (bioValue) {
           const bio = document.createElement("p");
