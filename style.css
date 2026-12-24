@@ -1555,3 +1555,19 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-left: 102px;
   }
 }
+
+
+/* Use exactly one longer accent rule: keep the DOM rule and disable the older pseudo-element */
+.vgmf-board-card .vgmf-board-name::after {
+  content: none !important;
+  display: none !important;
+}
+.vgmf-board-card .vgmf-board-name-rule {
+  display: block !important;
+  width: 82px !important;
+  height: 3px !important;
+  margin: 8px 0 9px !important;
+  border: 0 !important;
+  border-radius: 4px !important;
+  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%) !important;
+}
