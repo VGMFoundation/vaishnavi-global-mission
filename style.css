@@ -1571,3 +1571,13 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   border-radius: 4px !important;
   background: linear-gradient(90deg, #28745c 0%, #b99a52 100%) !important;
 }
+
+
+/* Align Board biographies cleanly along both left and right edges */
+.vgmf-board-card .vgmf-board-bio {
+  text-align: justify !important;
+  text-justify: inter-word;
+  text-align-last: left;
+  line-height: 1.68;
+  overflow-wrap: break-word;
+}
