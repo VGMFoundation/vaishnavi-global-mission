@@ -1832,10 +1832,11 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 .vgmf-message-signature::before { content: none; display: none; }
 .vgmf-message-role {
+  width: min(100%, 230px);
   color: #dfc58e;
   font-size: 13px;
   line-height: 1.6;
-  text-align: right;
+  text-align: center;
 }
 @media (max-width: 760px) {
   .vgmf-founder-message {
@@ -1891,11 +1892,9 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   font-weight: 650;
 }
 .vgmf-message-organisation {
+  width: min(100%, 230px);
   color: #edf4ef;
   font-size: 13px;
   line-height: 1.6;
-  text-align: right;
-}
-@media (max-width: 760px) {
-  .vgmf-message-organisation { text-align: right; }
+  text-align: center;
 }
