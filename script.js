@@ -166,6 +166,10 @@
         designation.className = "vgmf-board-inline-designation";
         designation.textContent = "(" + (language === "hi" ? (roleHi[member.designation] || member.designation || "") : (member.designation || "")) + ")";
         name.appendChild(designation);
+        const nameRule = document.createElement("span");
+        nameRule.className = "vgmf-board-name-rule";
+        nameRule.setAttribute("aria-hidden", "true");
+        name.appendChild(nameRule);
         card.appendChild(name);
         const bioValue = language === "hi" ? (member.bio_hi || member.bio_en) : (member.bio_en || member.bio_hi);
         if (bioValue) {
