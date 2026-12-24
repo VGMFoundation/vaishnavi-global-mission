@@ -1405,3 +1405,50 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-board-card .vgmf-board-designation { grid-column: 2; grid-row: 2; }
   .vgmf-board-card .vgmf-board-bio { grid-column: 1 / -1; grid-row: 3; }
 }
+
+
+/* Natural text wrap around the Board portrait: bio starts on the right and continues full width below */
+.vgmf-board-card {
+  display: block;
+  text-align: left;
+}
+.vgmf-board-photo,
+.vgmf-board-placeholder {
+  float: left;
+  width: 112px;
+  height: 124px;
+  margin: 0 20px 12px 0;
+}
+.vgmf-board-card h4 {
+  width: auto;
+  margin: 2px 0 8px;
+  text-align: left;
+}
+.vgmf-board-card .vgmf-board-designation {
+  display: inline-flex;
+  margin: 0 0 10px;
+  text-align: left;
+}
+.vgmf-board-card .vgmf-board-bio {
+  width: auto;
+  margin: 0 !important;
+  padding: 0;
+  border-top: 0;
+  text-align: left;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.vgmf-board-card::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+@media (max-width: 420px) {
+  .vgmf-board-photo,
+  .vgmf-board-placeholder {
+    width: 88px;
+    height: 104px;
+    margin-right: 14px;
+    margin-bottom: 10px;
+  }
+}
