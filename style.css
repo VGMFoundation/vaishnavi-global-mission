@@ -1860,7 +1860,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     text-align: right;
   }
   .vgmf-message-signature { text-align: right; }
-  .vgmf-message-role { text-align: right; }
+  .vgmf-message-role { text-align: center; }
 }
 
 
