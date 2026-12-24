@@ -1938,14 +1938,14 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 
 /* Improve bilingual Founder Message label readability, especially Hindi */
 .vgmf-message-heading .vgmf-kicker {
-  font-size: clamp(14px, 1.15vw, 16px);
-  letter-spacing: .35px;
-  line-height: 1.55;
+  font-size: clamp(16px, 1.3vw, 18px);
+  letter-spacing: .25px;
+  line-height: 1.6;
   font-weight: 800;
 }
 @media (max-width: 760px) {
   .vgmf-message-heading .vgmf-kicker {
-    font-size: 14px;
-    letter-spacing: .2px;
+    font-size: 16px;
+    letter-spacing: .15px;
   }
 }
