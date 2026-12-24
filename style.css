@@ -1479,3 +1479,15 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   border-top: 0;
   line-height: 1.62;
 }
+
+
+/* Subtle brand accent beneath each Board member name */
+.vgmf-board-card .vgmf-board-name::after {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 3px;
+  margin: 7px 0 7px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%);
+}
