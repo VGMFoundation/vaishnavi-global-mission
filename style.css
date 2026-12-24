@@ -1506,3 +1506,14 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   opacity: 1 !important;
   visibility: visible !important;
 }
+
+
+/* Explicit DOM accent rule under each Board member name */
+.vgmf-board-card .vgmf-board-name-rule {
+  display: block !important;
+  width: 52px !important;
+  height: 3px !important;
+  margin: 8px 0 9px !important;
+  border-radius: 4px !important;
+  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%) !important;
+}
