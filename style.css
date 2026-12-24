@@ -1452,3 +1452,30 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-bottom: 10px;
   }
 }
+
+
+/* Compact Board heading: show designation beside the name and start bio immediately below */
+.vgmf-board-card .vgmf-board-name {
+  display: block;
+  width: auto;
+  margin: 1px 0 5px;
+  font-size: clamp(16px, 1.25vw, 18px);
+  line-height: 1.35;
+  font-weight: 750;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.vgmf-board-card .vgmf-board-inline-designation {
+  display: inline;
+  margin-left: 5px;
+  color: #28745c;
+  font-size: .82em;
+  font-weight: 650;
+  white-space: normal;
+}
+.vgmf-board-card .vgmf-board-bio {
+  margin-top: 0 !important;
+  padding-top: 0;
+  border-top: 0;
+  line-height: 1.62;
+}
