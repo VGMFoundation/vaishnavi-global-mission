@@ -1900,34 +1900,37 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   text-align: center;
 }
 
-/* Final founder sign-off alignment: one shared centered text block */
+
+/* Founder sign-off: right-aligned block with centered role and organisation */
 .vgmf-message-signoff {
   display: flex;
   flex-direction: column;
-  align-items: stretch;
-  width: min(100%, max-content);
+  align-items: flex-end;
+  width: 300px;
   max-width: 100%;
-  margin-left: auto;
-  text-align: center;
-}
-.vgmf-message-signature,
-.vgmf-message-role,
-.vgmf-message-organisation {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
+  margin: 30px 0 0 auto;
+  gap: 2px;
+  text-align: right;
 }
 .vgmf-message-signature {
+  width: 100%;
+  margin: 0 0 4px;
   text-align: right;
 }
 .vgmf-message-role,
 .vgmf-message-organisation {
+  display: block;
+  width: 100%;
+  max-width: 100%;
   text-align: center;
 }
 @media (max-width: 760px) {
   .vgmf-message-signoff {
-    width: min(100%, max-content);
-    margin-left: auto;
-    margin-right: 0;
+    width: min(300px, 100%);
+    margin: 26px 0 0 auto;
+    align-items: stretch;
   }
+  .vgmf-message-signature { text-align: right; }
+  .vgmf-message-role,
+  .vgmf-message-organisation { text-align: center; }
 }
