@@ -1820,7 +1820,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 .vgmf-message-signature {
   display: block;
-  width: min(100%, 230px);
+  width: min(100%, 300px);
   margin: 0 0 7px;
   padding-top: 12px;
   border-top: 1.5px solid #d8bd7c;
@@ -1832,7 +1832,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 .vgmf-message-signature::before { content: none; display: none; }
 .vgmf-message-role {
-  width: min(100%, 230px);
+  width: min(100%, 300px);
   color: #dfc58e;
   font-size: 13px;
   line-height: 1.6;
