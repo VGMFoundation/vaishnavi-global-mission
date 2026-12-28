@@ -2452,3 +2452,17 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     width: 100%;
   }
 }
+
+
+/* Remove vertical paragraph gaps in the continuous Founder Message */
+.vgmf-founder-layout .vgmf-message-copy-rest {
+  margin: 0 !important;
+  padding-top: 0 !important;
+}
+.vgmf-founder-layout .vgmf-message-copy-rest p,
+.vgmf-founder-layout .vgmf-message-copy-rest p + p,
+.vgmf-founder-layout .vgmf-message-copy-rest p:last-child {
+  margin-block: 0 !important;
+  padding-block: 0 !important;
+  line-height: 1.8;
+}
