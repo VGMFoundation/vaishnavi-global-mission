@@ -2109,7 +2109,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .vgmf-founder-top {
   display: contents;
 }
-.vgmf-founder-layout > .vgmf-founder-profile {
+.vgmf-founder-layout .vgmf-founder-profile {
   grid-column: 1;
   grid-row: 1;
   width: 100%;
@@ -2128,7 +2128,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   position: relative;
   overflow: hidden;
 }
-.vgmf-founder-layout > .vgmf-founder-profile::before {
+.vgmf-founder-layout .vgmf-founder-profile::before {
   width: 4px;
 }
 .vgmf-founder-layout .vgmf-founder-image-wrap {
@@ -2174,7 +2174,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   line-height: 1.72;
   text-align: left;
 }
-.vgmf-founder-layout > .vgmf-founder-message {
+.vgmf-founder-layout .vgmf-founder-message {
   grid-column: 2;
   grid-row: 1;
   width: 100%;
@@ -2274,7 +2274,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     grid-template-columns: minmax(250px, .82fr) minmax(0, 1.18fr);
     column-gap: 14px;
   }
-  .vgmf-founder-layout > .vgmf-founder-profile {
+  .vgmf-founder-layout .vgmf-founder-profile {
     grid-template-columns: 1fr;
     gap: 13px;
     padding: 18px;
@@ -2300,7 +2300,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     row-gap: 0;
     margin-bottom: 48px;
   }
-  .vgmf-founder-layout > .vgmf-founder-profile {
+  .vgmf-founder-layout .vgmf-founder-profile {
     grid-column: 1;
     grid-row: 1;
     grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
@@ -2318,7 +2318,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-left: 0;
     margin-right: 0;
   }
-  .vgmf-founder-layout > .vgmf-founder-message {
+  .vgmf-founder-layout .vgmf-founder-message {
     grid-column: 1;
     grid-row: 2;
     border-radius: 0;
@@ -2342,7 +2342,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   }
 }
 @media (max-width: 420px) {
-  .vgmf-founder-layout > .vgmf-founder-profile {
+  .vgmf-founder-layout .vgmf-founder-profile {
     grid-template-columns: 1fr;
   }
   .vgmf-founder-layout .vgmf-founder-image-wrap {
