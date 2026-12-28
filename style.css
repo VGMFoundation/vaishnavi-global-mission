@@ -3005,3 +3005,68 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   }
   .contact-details p:nth-child(4){padding-left:0!important;border-left:0!important;border-bottom:0!important}
 }
+
+
+/* Compact footer brand lockup: emblem beside the organisation name */
+.footer{
+  padding:20px 7%!important;
+  grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) auto!important;
+  gap:clamp(18px,2.5vw,32px)!important;
+}
+.footer-brand-lockup{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  min-width:0;
+}
+.footer-logo{
+  flex:0 0 58px;
+  width:58px!important;
+  height:58px!important;
+  object-fit:contain;
+  object-position:center;
+  margin:0!important;
+}
+.footer-brand-copy{min-width:0}
+.footer-brand-copy strong{
+  display:block;
+  font-size:14px;
+  line-height:1.4;
+  letter-spacing:.1px;
+}
+.footer-brand-copy p{
+  max-width:330px;
+  margin:4px 0 0!important;
+  color:#a9bdb2;
+  font-size:11px!important;
+  line-height:1.5!important;
+}
+.footer-links{gap:9px 16px!important}
+.footer-links a{font-size:11px!important}
+.footer>small{
+  max-width:220px;
+  text-align:right;
+  line-height:1.6;
+}
+@media(max-width:900px){
+  .footer{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    row-gap:18px!important;
+  }
+  .footer-brand{grid-column:1 / -1}
+  .footer>small{text-align:left;justify-self:end}
+}
+@media(max-width:760px){
+  .footer{
+    grid-template-columns:1fr!important;
+    padding:20px 7%!important;
+    gap:15px!important;
+  }
+  .footer-brand{grid-column:auto}
+  .footer-brand-lockup{gap:12px}
+  .footer-logo{flex-basis:52px;width:52px!important;height:52px!important}
+  .footer-brand-copy strong{font-size:13px}
+  .footer-brand-copy p{font-size:11px!important}
+  .footer>small{max-width:none;text-align:left;justify-self:start}
+  .footer-links{gap:9px 15px!important}
+}
