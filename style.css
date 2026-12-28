@@ -2466,3 +2466,29 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   padding-block: 0 !important;
   line-height: 1.8;
 }
+
+
+/* Keep the complete Founder Message flowing without a vertical jump */
+.vgmf-founder-top {
+  align-items: start !important;
+}
+.vgmf-founder-top .vgmf-founder-message {
+  height: auto !important;
+  align-self: start;
+}
+.vgmf-founder-top .vgmf-message-copy {
+  padding: 0 !important;
+  border: 0 !important;
+}
+.vgmf-founder-top .vgmf-message-copy p,
+.vgmf-founder-top .vgmf-message-copy p + p {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.8;
+}
+.vgmf-founder-top .vgmf-message-copy p + p {
+  margin-top: 0 !important;
+}
+.vgmf-message-copy-rest[hidden] {
+  display: none !important;
+}
