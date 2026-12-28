@@ -2492,3 +2492,79 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .vgmf-message-copy-rest[hidden] {
   display: none !important;
 }
+
+
+/* Final Founder layout: profile left, complete continuous message right */
+.vgmf-founder-layout {
+  display: block !important;
+  overflow: hidden;
+}
+.vgmf-founder-top {
+  display: grid !important;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr) !important;
+  align-items: start !important;
+  gap: 0 !important;
+}
+.vgmf-founder-top .vgmf-founder-profile {
+  position: relative;
+  display: grid;
+  align-self: start !important;
+  grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
+  gap: clamp(14px, 1.6vw, 22px);
+  padding: clamp(22px, 2.5vw, 34px);
+  border: 0 !important;
+  border-radius: 0;
+}
+.vgmf-founder-top .vgmf-founder-profile::after {
+  content: "";
+  position: absolute;
+  left: clamp(22px, 2.5vw, 34px);
+  right: clamp(22px, 2.5vw, 34px);
+  bottom: 0;
+  height: 1px;
+  background: rgba(222, 199, 145, .42);
+}
+.vgmf-founder-top .vgmf-founder-message {
+  display: flex;
+  flex-direction: column;
+  align-self: start;
+  height: auto !important;
+  min-height: 0;
+  padding: clamp(22px, 2.5vw, 34px);
+}
+.vgmf-founder-top .vgmf-message-heading { margin-bottom: 16px; }
+.vgmf-founder-top .vgmf-message-copy {
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+.vgmf-founder-top .vgmf-message-copy p,
+.vgmf-founder-top .vgmf-message-copy p + p {
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.8;
+  text-align: left;
+}
+.vgmf-founder-top .vgmf-message-signoff {
+  margin: 26px 0 0 auto;
+  flex: 0 0 auto;
+}
+.vgmf-message-continuation { display: none !important; }
+@media (max-width: 760px) {
+  .vgmf-founder-top { grid-template-columns: 1fr !important; }
+  .vgmf-founder-top .vgmf-founder-profile {
+    grid-template-columns: minmax(110px, .7fr) minmax(0, 1.3fr);
+    padding: 24px 22px;
+  }
+  .vgmf-founder-top .vgmf-founder-profile::after {
+    left: 22px;
+    right: 22px;
+  }
+  .vgmf-founder-top .vgmf-founder-message { padding: 24px 22px; }
+}
+@media (max-width: 460px) {
+  .vgmf-founder-top .vgmf-founder-profile { grid-template-columns: 1fr; }
+  .vgmf-founder-top .vgmf-founder-image-wrap { width: min(100%, 220px); margin: 0 auto; }
+  .vgmf-founder-top .vgmf-founder-bio { text-align: center; }
+  .vgmf-founder-top .vgmf-founder-bio > p:last-child { text-align: left; }
+}
