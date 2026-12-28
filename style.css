@@ -2568,3 +2568,53 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-founder-top .vgmf-founder-bio { text-align: center; }
   .vgmf-founder-top .vgmf-founder-bio > p:last-child { text-align: left; }
 }
+
+
+/* Founder message: opening beside profile, then flowing across full width */
+.vgmf-founder-top {
+  grid-template-columns: minmax(0, 32%) minmax(0, 68%) !important;
+  align-items: start !important;
+}
+.vgmf-founder-top .vgmf-founder-profile {
+  border-right: 0 !important;
+  border-bottom: 1px solid rgba(222, 199, 145, .5) !important;
+  padding-bottom: clamp(22px, 2.5vw, 34px);
+}
+.vgmf-founder-top .vgmf-founder-profile::after { display: none !important; }
+.vgmf-founder-top .vgmf-founder-message {
+  min-width: 0;
+  padding-left: clamp(22px, 2.5vw, 34px);
+}
+.vgmf-founder-top .vgmf-message-copy p { margin: 0 !important; }
+.vgmf-message-continuation {
+  display: block !important;
+  width: 100%;
+  padding: clamp(18px, 2vw, 26px) clamp(22px, 2.5vw, 34px) clamp(26px, 3vw, 40px);
+  border-top: 1px solid rgba(222, 199, 145, .5);
+}
+.vgmf-message-copy-rest { margin: 0 !important; padding: 0 !important; border: 0 !important; }
+.vgmf-message-copy-rest p,
+.vgmf-message-copy-rest p + p {
+  margin: 0 0 10px !important; padding: 0 !important;
+  color: #f5f7f3; font-size: 14px; line-height: 1.8; text-align: left;
+}
+.vgmf-message-copy-rest p:last-child { margin-bottom: 0 !important; }
+.vgmf-message-continuation .vgmf-message-signoff {
+  width: 260px; max-width: 100%; margin: 26px 0 0 auto;
+  display: flex; flex-direction: column; align-items: center; gap: 1px; text-align: center;
+}
+.vgmf-message-continuation .vgmf-message-signature {
+  width: 100%; margin: 0 0 2px; padding-top: 5px; border-top: 1px solid #d8bd7c;
+  color: #fff; font-size: 15px; font-weight: 700; line-height: 1.4; text-align: center;
+}
+.vgmf-message-continuation .vgmf-message-role,
+.vgmf-message-continuation .vgmf-message-organisation {
+  display: block; width: 100%; color: #e4c989; font-size: 12px; line-height: 1.5; text-align: center;
+}
+.vgmf-message-continuation .vgmf-message-organisation { color: #f5f7f3; }
+@media (max-width: 760px) {
+  .vgmf-founder-top { grid-template-columns: 1fr !important; }
+  .vgmf-founder-top .vgmf-founder-profile { border-bottom: 1px solid rgba(222, 199, 145, .5) !important; }
+  .vgmf-founder-top .vgmf-founder-message { padding: 24px 22px !important; }
+  .vgmf-message-continuation { padding: 20px 22px 26px !important; }
+}
