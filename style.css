@@ -2778,3 +2778,20 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     line-height:1.32!important;
   }
 }
+
+
+/* Founder Message statement: single line on desktop, responsive on mobile */
+.vgmf-founder-layout .vgmf-message-heading h3{
+  max-width:none!important;
+  width:100%!important;
+  white-space:nowrap!important;
+  text-wrap:nowrap!important;
+  font-size:clamp(17px,1.65vw,25px)!important;
+}
+@media(max-width:760px){
+  .vgmf-founder-layout .vgmf-message-heading h3{
+    white-space:normal!important;
+    text-wrap:balance!important;
+    font-size:clamp(19px,4.8vw,24px)!important;
+  }
+}
