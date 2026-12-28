@@ -1949,3 +1949,138 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     letter-spacing: .15px;
   }
 }
+
+
+/* Founder section: compact full-width profile + message layout */
+.vgmf-founder-layout {
+  width: min(100%, 1400px);
+  margin: 0 auto 64px;
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  align-items: stretch;
+  gap: clamp(16px, 2vw, 26px);
+}
+.vgmf-founder-layout .vgmf-founder-profile {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: clamp(18px, 2vw, 26px);
+  grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
+  align-content: start;
+  align-items: start;
+  gap: clamp(14px, 1.6vw, 22px);
+}
+.vgmf-founder-layout .vgmf-founder-image-wrap {
+  width: 100%;
+  margin: 0;
+  aspect-ratio: 3 / 4;
+}
+.vgmf-founder-layout .vgmf-founder-bio h3 {
+  margin-top: 2px;
+  font-size: clamp(21px, 2vw, 29px);
+  overflow-wrap: anywhere;
+}
+.vgmf-founder-layout .vgmf-founder-bio .vgmf-founder-position {
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+.vgmf-founder-layout .vgmf-founder-bio > p:last-child {
+  font-size: 14px;
+  line-height: 1.75;
+}
+.vgmf-founder-layout .vgmf-founder-message {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: clamp(22px, 2.5vw, 34px);
+}
+.vgmf-founder-layout .vgmf-message-heading { margin-bottom: 18px; }
+.vgmf-founder-layout .vgmf-message-heading h3 {
+  font-size: clamp(22px, 2.2vw, 29px);
+  margin-top: 10px;
+}
+.vgmf-founder-layout .vgmf-message-copy {
+  padding-top: 18px;
+}
+.vgmf-founder-layout .vgmf-message-copy p {
+  font-size: 14px;
+  line-height: 1.75;
+  margin-bottom: 13px;
+}
+.vgmf-founder-layout .vgmf-message-signoff {
+  width: 230px;
+  max-width: 100%;
+  margin: 24px 0 0 auto;
+  align-items: center;
+  gap: 1px;
+  text-align: center;
+}
+.vgmf-founder-layout .vgmf-message-signature {
+  width: 100%;
+  margin: 0 0 2px;
+  padding-top: 5px;
+  border-top: 1px solid #d8bd7c;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+}
+.vgmf-founder-layout .vgmf-message-role,
+.vgmf-founder-layout .vgmf-message-organisation {
+  width: 100%;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.5;
+}
+@media (max-width: 980px) {
+  .vgmf-founder-layout {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: 14px;
+  }
+  .vgmf-founder-layout .vgmf-founder-profile {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .vgmf-founder-layout .vgmf-founder-image-wrap {
+    width: min(100%, 190px);
+    margin: 0 auto;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio { text-align: center; }
+  .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
+  .vgmf-founder-layout .vgmf-founder-bio > p:last-child { text-align: left; }
+}
+@media (max-width: 760px) {
+  .vgmf-founder-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 54px;
+  }
+  .vgmf-founder-layout .vgmf-founder-profile {
+    grid-template-columns: minmax(110px, .7fr) minmax(0, 1.3fr);
+    align-items: start;
+    padding: 20px;
+  }
+  .vgmf-founder-layout .vgmf-founder-image-wrap { width: 100%; margin: 0; }
+  .vgmf-founder-layout .vgmf-founder-bio { text-align: left; }
+  .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: 0; }
+  .vgmf-founder-layout .vgmf-founder-message {
+    height: auto;
+    margin: 0;
+    padding: 26px 22px;
+  }
+  .vgmf-founder-layout .vgmf-message-signoff { margin: 24px 0 0 auto; }
+}
+@media (max-width: 460px) {
+  .vgmf-founder-layout .vgmf-founder-profile {
+    grid-template-columns: 1fr;
+  }
+  .vgmf-founder-layout .vgmf-founder-image-wrap {
+    width: min(100%, 220px);
+    margin: 0 auto;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio { text-align: center; }
+  .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
+}
