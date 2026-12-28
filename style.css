@@ -2084,3 +2084,12 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-founder-layout .vgmf-founder-bio { text-align: center; }
   .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
 }
+
+/* Keep the founder profile compact rather than stretching empty space */
+.vgmf-founder-layout .vgmf-founder-profile {
+  height: auto;
+  align-self: start;
+}
+.vgmf-founder-layout .vgmf-message-signature {
+  text-align: center;
+}
