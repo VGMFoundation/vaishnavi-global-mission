@@ -2379,3 +2379,13 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-founder-top .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
   .vgmf-founder-top .vgmf-founder-bio > p:last-child { text-align: left; }
 }
+
+
+/* Keep the founder's message visually continuous across the full-width section */
+.vgmf-message-copy-rest {
+  padding-top: 0;
+  border-top: 0;
+}
+@media (max-width: 760px) {
+  .vgmf-message-copy-rest { padding-top: 0; }
+}
