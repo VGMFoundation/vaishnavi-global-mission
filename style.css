@@ -2417,3 +2417,38 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .vgmf-message-copy-rest p + p {
   margin-top: 0;
 }
+
+
+/* Founder section: divider belongs only to the profile column */
+.vgmf-founder-top .vgmf-message-copy {
+  border-top: 0;
+  padding-top: 0;
+}
+.vgmf-message-continuation {
+  position: relative;
+  padding-top: 1px;
+}
+.vgmf-message-continuation::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: auto;
+  width: 41%;
+  height: 1px;
+  background: rgba(222, 199, 145, .42);
+}
+.vgmf-message-copy-rest {
+  border-top: 0;
+  padding-top: 0;
+}
+.vgmf-message-copy-rest p,
+.vgmf-message-copy-rest p + p {
+  margin: 0;
+  padding: 0;
+}
+@media (max-width: 760px) {
+  .vgmf-message-continuation::before {
+    width: 100%;
+  }
+}
