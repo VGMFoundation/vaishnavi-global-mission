@@ -3070,3 +3070,13 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .footer>small{max-width:none;text-align:left;justify-self:start}
   .footer-links{gap:9px 15px!important}
 }
+
+
+/* Keep the footer tagline on one line on desktop */
+.footer-brand-copy p{
+  max-width:none!important;
+  white-space:nowrap!important;
+}
+@media(max-width:760px){
+  .footer-brand-copy p{white-space:normal!important}
+}
