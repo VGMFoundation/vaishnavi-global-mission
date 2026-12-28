@@ -2360,3 +2360,20 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     text-align: left;
   }
 }
+
+
+/* Founder message: remove internal divider and keep continuation seamless */
+.vgmf-founder-layout .vgmf-message-copy {
+  padding-top: 0;
+  border-top: 0 !important;
+}
+.vgmf-founder-layout > .vgmf-message-continuation {
+  padding-top: 0;
+  border-top: 0 !important;
+}
+@media (max-width: 680px) {
+  .vgmf-founder-layout > .vgmf-message-continuation {
+    padding-top: 0;
+    border-top: 0 !important;
+  }
+}
