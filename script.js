@@ -118,6 +118,7 @@
       const signature = document.querySelector(".vgmf-message-signature");
       const role = document.querySelector(".vgmf-message-role");
       const copy = document.querySelector(".vgmf-message-copy");
+      const copyRest = document.querySelector(".vgmf-message-copy-rest");
       if (photo && f.photo_url) photo.src = f.photo_url;
       if (photo) photo.alt = pick(f.name_en, f.name_hi) + ", " + pick(f.designation_en, f.designation_hi);
       if (name) name.textContent = pick(f.name_en, f.name_hi);
@@ -127,12 +128,21 @@
       if (heading) heading.textContent = pick(f.message_heading_en, f.message_heading_hi);
       if (signature) signature.textContent = pick(f.message_signature_en, f.message_signature_hi);
       if (role) role.textContent = pick(f.message_role_en, f.message_role_hi).replace(/\s*,\s*VGMF\s*$/i, "").trim();
+      const messageParagraphs = String(pick(f.message_en, f.message_hi)).split(/\n\s*\n/).filter(Boolean);
       if (copy) {
         copy.replaceChildren();
-        String(pick(f.message_en, f.message_hi)).split(/\n\s*\n/).filter(Boolean).forEach((paragraph) => {
+        if (messageParagraphs[0]) {
+          const p = document.createElement("p");
+          p.textContent = messageParagraphs[0];
+          copy.appendChild(p);
+        }
+      }
+      if (copyRest) {
+        copyRest.replaceChildren();
+        messageParagraphs.slice(1).forEach((paragraph) => {
           const p = document.createElement("p");
           p.textContent = paragraph;
-          copy.appendChild(p);
+          copyRest.appendChild(p);
         });
       }
     }
