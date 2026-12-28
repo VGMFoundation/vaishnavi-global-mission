@@ -2734,3 +2734,28 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .vgmf-founder-layout .vgmf-message-copy-rest{margin:0!important;padding:0!important}
 .vgmf-founder-layout .vgmf-message-copy p,.vgmf-founder-layout .vgmf-message-copy-rest p{color:#f0f5f1!important;font-size:14px;line-height:1.78;text-align:justify;text-justify:inter-word}
 @media(max-width:680px){.vgmf-founder-layout .vgmf-founder-profile{float:none!important;width:100%!important;max-width:none!important;margin:0!important;border-bottom:1px solid rgba(185,154,82,.45)!important}.vgmf-founder-layout .vgmf-message-heading{padding:22px 21px 0!important}.vgmf-founder-layout .vgmf-message-copy{padding:0 21px!important}.vgmf-founder-layout>.vgmf-message-continuation{padding:0 21px 24px!important}.vgmf-founder-layout .vgmf-message-copy p,.vgmf-founder-layout .vgmf-message-copy-rest p{text-align:left}}
+
+
+/* Founder profile: wider desktop card and single-line founder name */
+.vgmf-founder-layout .vgmf-founder-profile{
+  width:42%!important;
+  max-width:520px!important;
+  grid-template-columns:minmax(145px,.78fr) minmax(0,1.22fr)!important;
+  gap:20px!important;
+}
+.vgmf-founder-layout .vgmf-founder-bio h3{
+  white-space:nowrap!important;
+  font-size:clamp(18px,1.8vw,26px)!important;
+  letter-spacing:-.35px;
+}
+@media(max-width:680px){
+  .vgmf-founder-layout .vgmf-founder-profile{
+    width:100%!important;
+    max-width:none!important;
+    grid-template-columns:minmax(105px,.72fr) minmax(0,1.28fr)!important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio h3{
+    white-space:normal!important;
+    font-size:clamp(20px,5vw,27px)!important;
+  }
+}
