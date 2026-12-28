@@ -2795,3 +2795,38 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     font-size:clamp(19px,4.8vw,24px)!important;
   }
 }
+
+
+/* Mobile Founder section: keep profile and message in separate stacked blocks */
+@media(max-width:680px){
+  .vgmf-founder-layout .vgmf-founder-profile{
+    float:none!important;
+    display:grid!important;
+    position:relative!important;
+    width:100%!important;
+    max-width:none!important;
+    margin:0!important;
+    clear:both!important;
+    box-sizing:border-box!important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio h3{
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+    word-break:normal!important;
+  }
+  .vgmf-founder-layout .vgmf-founder-message{
+    display:block!important;
+    position:relative!important;
+    clear:both!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    box-sizing:border-box!important;
+  }
+  .vgmf-founder-layout .vgmf-message-heading h3{
+    white-space:normal!important;
+    overflow-wrap:normal!important;
+    text-wrap:balance!important;
+  }
+}
