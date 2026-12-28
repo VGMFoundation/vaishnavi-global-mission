@@ -2719,3 +2719,18 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     text-align: left;
   }
 }
+
+
+/* Founder message: continuation follows the opening paragraph, not profile height */
+.vgmf-founder-layout{display:flow-root!important;position:relative;background:#174a3a!important;overflow:hidden!important}
+.vgmf-founder-layout .vgmf-founder-top{display:contents!important}
+.vgmf-founder-layout .vgmf-founder-profile{float:left!important;display:grid!important;grid-column:auto!important;grid-row:auto!important;width:34%!important;max-width:430px!important;height:auto!important;margin:0 26px 18px 0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:linear-gradient(145deg,#fff 0%,#f3f8f3 100%)!important}
+.vgmf-founder-layout .vgmf-founder-message{display:contents!important;grid-column:auto!important;grid-row:auto!important}
+.vgmf-founder-layout .vgmf-message-heading{display:block!important;margin:0 0 10px!important;padding:24px 30px 0!important}
+.vgmf-founder-layout .vgmf-message-heading h3{display:none!important}
+.vgmf-founder-layout .vgmf-message-copy{display:block!important;margin:0!important;padding:0 30px!important;border:0!important}
+.vgmf-founder-layout .vgmf-message-copy p:last-child{margin-bottom:0!important}
+.vgmf-founder-layout>.vgmf-message-continuation{display:block!important;clear:none!important;grid-column:auto!important;grid-row:auto!important;width:100%!important;margin:0!important;padding:0 30px 28px!important;border:0!important;border-radius:0 0 18px 18px!important;box-shadow:none!important;background:transparent!important}
+.vgmf-founder-layout .vgmf-message-copy-rest{margin:0!important;padding:0!important}
+.vgmf-founder-layout .vgmf-message-copy p,.vgmf-founder-layout .vgmf-message-copy-rest p{color:#f0f5f1!important;font-size:14px;line-height:1.78;text-align:justify;text-justify:inter-word}
+@media(max-width:680px){.vgmf-founder-layout .vgmf-founder-profile{float:none!important;width:100%!important;max-width:none!important;margin:0!important;border-bottom:1px solid rgba(185,154,82,.45)!important}.vgmf-founder-layout .vgmf-message-heading{padding:22px 21px 0!important}.vgmf-founder-layout .vgmf-message-copy{padding:0 21px!important}.vgmf-founder-layout>.vgmf-message-continuation{padding:0 21px 24px!important}.vgmf-founder-layout .vgmf-message-copy p,.vgmf-founder-layout .vgmf-message-copy-rest p{text-align:left}}
