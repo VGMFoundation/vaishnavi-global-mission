@@ -2591,3 +2591,26 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     border-radius: 0;
   }
 }
+
+
+/* Founder section refinement: a single uninterrupted message colour and hierarchy */
+.vgmf-founder-layout {
+  background: #174a3a !important;
+}
+.vgmf-founder-layout .vgmf-founder-message,
+.vgmf-founder-layout > .vgmf-message-continuation {
+  background: transparent !important;
+}
+.vgmf-founder-layout .vgmf-founder-message::after {
+  content: none !important;
+}
+.vgmf-founder-layout .vgmf-message-heading h3 {
+  display: none !important;
+}
+.vgmf-founder-layout .vgmf-message-heading {
+  margin-bottom: 16px !important;
+}
+.vgmf-founder-layout .vgmf-message-copy,
+.vgmf-founder-layout .vgmf-message-copy-rest {
+  background: transparent !important;
+}
