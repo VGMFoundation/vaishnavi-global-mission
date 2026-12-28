@@ -131,15 +131,20 @@
       const messageParagraphs = String(pick(f.message_en, f.message_hi)).split(/\n\s*\n/).filter(Boolean);
       if (copy) {
         copy.replaceChildren();
-        messageParagraphs.forEach((paragraph) => {
+        if (messageParagraphs.length) {
           const p = document.createElement("p");
-          p.textContent = paragraph;
+          p.textContent = messageParagraphs[0];
           copy.appendChild(p);
-        });
+        }
       }
       if (copyRest) {
         copyRest.replaceChildren();
-        copyRest.hidden = true;
+        messageParagraphs.slice(1).forEach((paragraph) => {
+          const p = document.createElement("p");
+          p.textContent = paragraph;
+          copyRest.appendChild(p);
+        });
+        copyRest.hidden = messageParagraphs.length < 2;
       }
     }
     const grid = document.querySelector(".vgmf-board-grid");
