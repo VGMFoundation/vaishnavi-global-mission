@@ -131,7 +131,7 @@
       const messageParagraphs = String(pick(f.message_en, f.message_hi)).split(/\n\s*\n/).filter(Boolean);
       if (copy) {
         copy.replaceChildren();
-        if (messageParagraphs.length) {
+        if (messageParagraphs[0]) {
           const p = document.createElement("p");
           p.textContent = messageParagraphs[0];
           copy.appendChild(p);
@@ -144,7 +144,6 @@
           p.textContent = paragraph;
           copyRest.appendChild(p);
         });
-        copyRest.hidden = messageParagraphs.length < 2;
       }
     }
     const grid = document.querySelector(".vgmf-board-grid");
