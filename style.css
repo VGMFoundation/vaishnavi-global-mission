@@ -2543,3 +2543,9 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-right: auto;
   }
 }
+
+
+/* Founder message: remove the horizontal seam below the opening paragraph. */
+.vgmf-founder-layout .vgmf-founder-message {
+  border-bottom: 0 !important;
+}
