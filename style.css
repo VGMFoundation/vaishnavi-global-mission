@@ -2830,3 +2830,49 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     text-wrap:balance!important;
   }
 }
+
+
+/* Final mobile layout correction: stack Founder profile and message in normal flow */
+@media (max-width: 680px) {
+  .vgmf-founder-layout .vgmf-founder-top {
+    display: block !important;
+    width: 100% !important;
+    position: relative !important;
+    overflow: visible !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-profile {
+    display: grid !important;
+    float: none !important;
+    position: relative !important;
+    clear: both !important;
+    width: 100% !important;
+    max-width: none !important;
+    grid-template-columns: minmax(92px, .68fr) minmax(0, 1.32fr) !important;
+    gap: 14px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    overflow: visible !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio {
+    min-width: 0 !important;
+    width: auto !important;
+    overflow: visible !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio h3 {
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    font-size: clamp(17px, 4.5vw, 21px) !important;
+    line-height: 1.25 !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-message {
+    display: block !important;
+    position: relative !important;
+    clear: both !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+}
