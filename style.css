@@ -2549,3 +2549,45 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .vgmf-founder-layout .vgmf-founder-message {
   border-bottom: 0 !important;
 }
+
+
+/* Founder section: one unified outer frame with distinct profile/message surfaces */
+.vgmf-founder-layout {
+  display: flow-root !important;
+  width: min(100%, 1360px);
+  border: 1px solid rgba(185,154,82,.72);
+  border-radius: 20px;
+  overflow: hidden !important;
+  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
+  box-shadow: 0 16px 40px rgba(18,63,50,.14);
+}
+.vgmf-founder-layout .vgmf-founder-profile {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: linear-gradient(145deg, #ffffff 0%, #f3f8f3 100%);
+}
+.vgmf-founder-layout .vgmf-founder-message {
+  border: 0 !important;
+  border-radius: 0;
+  box-shadow: none;
+  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
+}
+.vgmf-founder-layout > .vgmf-message-continuation {
+  clear: both;
+  border: 0 !important;
+  border-radius: 0;
+  box-shadow: none;
+  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
+}
+@media (max-width: 680px) {
+  .vgmf-founder-layout .vgmf-founder-profile {
+    border-bottom: 1px solid rgba(185,154,82,.45);
+    border-radius: 0;
+  }
+  .vgmf-founder-layout .vgmf-founder-message,
+  .vgmf-founder-layout > .vgmf-message-continuation {
+    border-radius: 0;
+  }
+}
