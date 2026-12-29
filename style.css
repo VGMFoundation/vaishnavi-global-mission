@@ -3080,3 +3080,95 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 @media(max-width:760px){
   .footer-brand-copy p{white-space:normal!important}
 }
+
+
+/* Tablet and mobile-desktop viewport safeguards: prevent footer and founder collisions */
+@media (max-width: 1024px) {
+  .vgmf-founder-layout {
+    display: block !important;
+    overflow: hidden !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-top {
+    display: block !important;
+    width: 100% !important;
+    position: relative !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-profile {
+    float: none !important;
+    display: grid !important;
+    grid-template-columns: minmax(105px, 0.34fr) minmax(0, 1fr) !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto !important;
+    margin: 0 0 18px !important;
+    box-sizing: border-box !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio,
+  .vgmf-founder-layout .vgmf-founder-message {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    position: relative !important;
+    display: block !important;
+    clear: both !important;
+    box-sizing: border-box !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio h3 {
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+  .vgmf-founder-layout .vgmf-message-heading h3 {
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    text-wrap: balance !important;
+  }
+  .vgmf-founder-layout > .vgmf-message-continuation {
+    clear: both !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .footer {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-items: start !important;
+    gap: 14px !important;
+    padding: 20px 6% !important;
+  }
+  .footer-brand {
+    grid-column: auto !important;
+    min-width: 0 !important;
+  }
+  .footer-brand-lockup {
+    align-items: center !important;
+    max-width: 100% !important;
+  }
+  .footer-brand-copy {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+  .footer-brand-copy strong {
+    overflow-wrap: anywhere !important;
+  }
+  .footer-brand-copy p {
+    max-width: none !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+  .footer-links {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: flex-start !important;
+    min-width: 0 !important;
+    gap: 9px 16px !important;
+  }
+  .footer > small {
+    display: block !important;
+    max-width: none !important;
+    width: 100% !important;
+    text-align: left !important;
+    justify-self: start !important;
+    overflow-wrap: anywhere !important;
+  }
+}
