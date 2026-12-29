@@ -5,8 +5,6 @@
   const supportedLanguages = ["en", "hi"];
   let cmsFounder = null;
   let cmsBoard = [];
-  let publicActivities = [];
-  let activityLoadState = "loading";
   function setLanguage(nextLanguage) {
     if (!supportedLanguages.includes(nextLanguage)) return;
     document.documentElement.lang = nextLanguage;
@@ -22,7 +20,6 @@
       }
     });
     renderCmsContent(nextLanguage);
-    renderPublicActivities(nextLanguage);
     if (languageToggle) {
       languageToggle.textContent = nextLanguage === "en" ? "हिन्दी" : "English";
       languageToggle.setAttribute("aria-label", nextLanguage === "en" ? "Switch language to Hindi" : "Switch language to English");
@@ -106,114 +103,6 @@
     }
     document.addEventListener("visibilitychange", () => document.hidden ? stopHeroTimer() : startHeroTimer());
     startHeroTimer();
-  }
-
-  function renderPublicActivities(language) {
-    const grid = document.getElementById("vgmf-live-activities");
-    const status = document.getElementById("vgmf-live-activities-status");
-    if (!grid || !status) return;
-
-    grid.replaceChildren();
-    grid.setAttribute("aria-busy", activityLoadState === "loading" ? "true" : "false");
-
-    if (activityLoadState === "loading") {
-      status.hidden = false;
-      status.textContent = language === "hi" ? "गतिविधियों की जानकारी लोड हो रही है…" : "Loading activity updates…";
-      return;
-    }
-    if (activityLoadState === "error") {
-      status.hidden = false;
-      status.textContent = language === "hi"
-        ? "गतिविधियों की जानकारी अभी उपलब्ध नहीं है। कृपया बाद में पुनः देखें।"
-        : "Activity updates are temporarily unavailable. Please check back later.";
-      return;
-    }
-    if (!publicActivities.length) {
-      status.hidden = false;
-      status.textContent = language === "hi"
-        ? "अभी तक कोई प्रकाशित गतिविधि उपलब्ध नहीं है।"
-        : "No published activity updates are available yet.";
-      return;
-    }
-
-    status.hidden = true;
-    publicActivities.forEach((activity) => {
-      const card = document.createElement("article");
-      card.className = "programme-card activity-photo-card";
-
-      const photo = Array.isArray(activity.photos) ? activity.photos[0] : null;
-      if (photo && typeof photo.url === "string") {
-        try {
-          const photoUrl = new URL(photo.url);
-          if (photoUrl.protocol === "https:" && photoUrl.hostname === "raw.githubusercontent.com") {
-            const img = document.createElement("img");
-            img.className = "activity-photo";
-            img.src = photoUrl.href;
-            img.alt = language === "hi"
-              ? (photo.alt_hi || photo.alt_en || activity.title_hi || activity.title_en || "गतिविधि का चित्र")
-              : (photo.alt_en || photo.alt_hi || activity.title_en || activity.title_hi || "Activity photograph");
-            img.loading = "lazy";
-            img.decoding = "async";
-            card.appendChild(img);
-          }
-        } catch (error) {
-          // Ignore an invalid image URL and keep the activity text available.
-        }
-      }
-
-      const title = document.createElement("h3");
-      title.textContent = language === "hi"
-        ? (activity.title_hi || activity.title_en || "")
-        : (activity.title_en || activity.title_hi || "");
-      card.appendChild(title);
-
-      const descriptionText = language === "hi"
-        ? (activity.description_hi || activity.description_en || "")
-        : (activity.description_en || activity.description_hi || "");
-      if (descriptionText) {
-        const description = document.createElement("p");
-        description.textContent = descriptionText;
-        card.appendChild(description);
-      }
-
-      const rawDate = activity.activity_date || activity.date;
-      if (rawDate) {
-        const dateInput = String(rawDate);
-        const parsedDate = new Date(dateInput.length === 10 ? dateInput + "T00:00:00" : dateInput);
-        const dateText = Number.isNaN(parsedDate.getTime())
-          ? dateInput
-          : new Intl.DateTimeFormat(language === "hi" ? "hi-IN" : "en-IN", {
-              day: "numeric", month: "short", year: "numeric"
-            }).format(parsedDate);
-        const meta = document.createElement("small");
-        meta.textContent = language === "hi" ? "गतिविधि की तिथि · " + dateText : "Activity date · " + dateText;
-        card.appendChild(meta);
-      }
-
-      grid.appendChild(card);
-    });
-  }
-
-  async function loadPublicActivities() {
-    const apiBase = "https://vgmfoundation-api.vaishnaviglobalngo.workers.dev";
-    try {
-      const response = await fetch(apiBase + "/api/public/activities", {
-        method: "GET",
-        headers: { "Accept": "application/json" },
-        cache: "no-store"
-      });
-      if (!response.ok) throw new Error("Public activities unavailable");
-      const data = await response.json();
-      if (!data || data.success !== true || !Array.isArray(data.activities)) {
-        throw new Error("Unexpected public activities response");
-      }
-      publicActivities = data.activities;
-      activityLoadState = "loaded";
-    } catch (error) {
-      publicActivities = [];
-      activityLoadState = "error";
-    }
-    renderPublicActivities(document.documentElement.lang || "en");
   }
 
   function renderCmsContent(language) {
@@ -327,7 +216,6 @@
     }
   }
   loadCmsContent();
-  loadPublicActivities();
 
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
