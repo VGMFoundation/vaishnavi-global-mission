@@ -3172,3 +3172,38 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     overflow-wrap: anywhere !important;
   }
 }
+
+
+/* Keep the Foundation name in the main header on one line at every viewport */
+.site-header .brand {
+  max-width: 390px !important;
+  min-width: 0 !important;
+}
+.site-header .brand > span {
+  min-width: 0 !important;
+  flex: 0 1 auto !important;
+}
+.site-header .brand strong {
+  white-space: nowrap !important;
+  word-break: keep-all !important;
+  overflow-wrap: normal !important;
+  font-size: clamp(10px, 1vw, 13px) !important;
+  letter-spacing: -0.2px !important;
+}
+@media (max-width: 760px) {
+  .site-header .brand {
+    max-width: calc(100% - 58px) !important;
+    gap: 8px !important;
+  }
+  .site-header .brand-logo {
+    width: 42px !important;
+    height: 42px !important;
+  }
+  .site-header .brand strong {
+    font-size: clamp(9px, 2.65vw, 11px) !important;
+    line-height: 1.15 !important;
+  }
+  .site-header .brand small {
+    font-size: 9px !important;
+  }
+}
