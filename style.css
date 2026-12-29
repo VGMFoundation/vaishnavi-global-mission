@@ -3036,3 +3036,38 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     border-top: 1px solid #dfe9df;
   }
 }
+
+
+/* Keep account number and IFSC together in one balanced highlight panel */
+#donate .bank-primary-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, .95fr);
+  gap: 0;
+  align-items: center;
+  padding: 13px 0;
+}
+#donate .bank-primary-item {
+  display: grid;
+  min-width: 0;
+  gap: 6px;
+}
+#donate .bank-primary-item + .bank-primary-item {
+  margin-left: 12px;
+  padding-left: 12px;
+  border-left: 1px solid rgba(225, 242, 229, .35);
+}
+#donate .bank-primary-item strong {
+  font-size: clamp(12px, 1.25vw, 17px);
+  letter-spacing: .35px;
+  white-space: nowrap;
+}
+#donate .bank-ifsc-code strong {
+  font-size: clamp(11px, 1.1vw, 15px);
+  letter-spacing: .2px;
+}
+@media (max-width: 420px) {
+  #donate .bank-primary-pair { grid-template-columns: minmax(0, 1.25fr) minmax(0, .95fr); }
+  #donate .bank-primary-item + .bank-primary-item { margin-left: 8px; padding-left: 8px; }
+  #donate .bank-primary-item strong { font-size: 12px; }
+  #donate .bank-ifsc-code strong { font-size: 11px; }
+}
