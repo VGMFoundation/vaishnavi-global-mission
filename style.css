@@ -2719,16 +2719,12 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   margin-bottom: 20px;
 }
 .bank-emblem {
-  display: grid;
-  place-items: center;
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  border-radius: 13px;
-  background: #eaf3eb;
-  color: #1d6843;
-  font-size: 23px;
-  font-weight: 800;
+  display: block;
+  flex: 0 0 78px;
+  width: 78px;
+  height: 38px;
+  object-fit: contain;
+  object-position: left center;
 }
 .bank-card-kicker {
   margin: 0 0 4px !important;
