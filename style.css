@@ -2409,9 +2409,14 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 /* Keep the footer copyright in the intended two-line format at every viewport. */
 .footer > small {
   max-width: 280px;
+  text-align: left !important;
 }
 .footer > small .copyright-main {
   white-space: nowrap;
+}
+.footer > small > span:last-child {
+  display: inline-block;
+  text-align: left;
 }
 
 /* Reserve enough width for the complete first copyright line in desktop-site mode. */
