@@ -2672,3 +2672,208 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     gap: 3px;
   }
 }
+
+
+/* Refined institutional donation and bank account card */
+#donate.donate-section {
+  align-items: stretch;
+  gap: clamp(28px, 4vw, 54px);
+}
+#donate .donate-copy {
+  align-self: center;
+  max-width: 590px;
+}
+#donate .donate-copy .eyebrow {
+  letter-spacing: 1.7px;
+}
+#donate .donate-copy h2 {
+  max-width: 560px;
+  line-height: 1.16;
+}
+#donate .donate-copy > p:not(.eyebrow) {
+  max-width: 540px;
+}
+#donate .donate-copy .btn {
+  min-height: 46px;
+}
+#donate .bank-card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(20px, 2.7vw, 30px);
+  border: 1px solid #d8e5d9;
+  border-radius: 20px;
+  background: linear-gradient(155deg, #ffffff 0%, #fbfdfb 68%, #f1f7f1 100%);
+  box-shadow: 0 16px 42px rgba(26, 65, 42, .10);
+}
+#donate .bank-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  background: linear-gradient(90deg, #1d6843, #b18a42);
+}
+.bank-card-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.bank-emblem {
+  display: grid;
+  place-items: center;
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: #eaf3eb;
+  color: #1d6843;
+  font-size: 23px;
+  font-weight: 800;
+}
+.bank-card-kicker {
+  margin: 0 0 4px !important;
+  color: #8a6a30 !important;
+  font-size: 9px !important;
+  font-weight: 800;
+  letter-spacing: 1.35px;
+}
+.bank-card-top h3 {
+  margin: 0 !important;
+  color: #183d2b;
+  font-size: clamp(17px, 1.6vw, 20px);
+}
+.bank-status {
+  margin-left: auto;
+  padding: 5px 9px;
+  border: 1px solid #d5e6d8;
+  border-radius: 999px;
+  background: #f0f7f1;
+  color: #286442;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+.bank-account-holder {
+  display: grid;
+  gap: 5px;
+  padding: 13px 15px;
+  border: 1px solid #e4ece4;
+  border-radius: 12px;
+  background: #f7faf7;
+}
+.bank-account-holder span,
+.bank-primary-details span {
+  color: #6b7d70;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+.bank-account-holder strong {
+  color: #214a34;
+  font-size: 11px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.bank-primary-details {
+  display: grid;
+  gap: 5px;
+  margin: 12px 0;
+  padding: 16px 15px;
+  border-radius: 12px;
+  background: #1d5b3b;
+  color: #fff;
+}
+.bank-primary-details span { color: #d6e8da; }
+.bank-primary-details strong {
+  color: #fff;
+  font-size: clamp(19px, 2vw, 24px);
+  line-height: 1.25;
+  letter-spacing: 1.1px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.bank-details {
+  display: grid;
+  margin: 0;
+}
+.bank-details > div {
+  display: grid;
+  grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
+  gap: 12px;
+  padding: 10px 3px;
+  border-bottom: 1px solid #e8eee8;
+}
+.bank-details dt {
+  color: #68796d;
+  font-size: 11px;
+  font-weight: 650;
+}
+.bank-details dd {
+  margin: 0;
+  color: #263d30;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.bank-ifsc-row dd {
+  color: #1d6843;
+  letter-spacing: .65px;
+  font-variant-numeric: tabular-nums;
+}
+.bank-copy-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 750;
+}
+.bank-copy-button span { font-size: 16px; }
+.bank-copy-status {
+  min-height: 17px;
+  margin: 5px 0 0 !important;
+  color: #246640 !important;
+  font-size: 11px !important;
+  text-align: center;
+}
+.donate-transparency {
+  margin-top: 19px;
+  padding-top: 16px;
+  border-top: 1px solid #e3ebe3;
+}
+.donate-transparency h3 {
+  margin: 0 0 7px !important;
+  color: #244c35;
+  font-size: 15px !important;
+}
+.donate-transparency p {
+  margin: 0 0 9px;
+  color: #4d6154 !important;
+  font-size: 12px !important;
+  line-height: 1.7;
+}
+.donate-transparency small {
+  display: block;
+  padding-top: 9px;
+  border-top: 1px solid #e8eee8;
+  color: #5e675f !important;
+  font-size: 10px !important;
+  line-height: 1.65;
+}
+@media (max-width: 760px) {
+  #donate.donate-section { gap: 22px; }
+  #donate .bank-card { padding: 20px 17px; border-radius: 16px; }
+}
+@media (max-width: 420px) {
+  .bank-card-top { gap: 9px; }
+  .bank-emblem { flex-basis: 38px; width: 38px; height: 38px; }
+  .bank-status { padding: 4px 7px; font-size: 9px; }
+  .bank-details > div { grid-template-columns: 1fr; gap: 3px; }
+  .bank-primary-details strong { font-size: 19px; }
+}
