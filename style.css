@@ -2873,3 +2873,96 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .bank-details > div { grid-template-columns: 1fr; gap: 3px; }
   .bank-primary-details strong { font-size: 19px; }
 }
+
+
+/* Balanced donation layout: support areas beside a compact horizontal bank-details grid. */
+#donate.donate-section {
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  gap: clamp(30px, 4vw, 58px);
+}
+#donate .donate-copy { max-width: 620px; }
+.donation-support {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #d8e4da;
+}
+.donation-support > h3 {
+  margin: 0 0 13px;
+  color: #6b7d70;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.35px;
+}
+.donation-support-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.donation-support-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-height: 88px;
+  padding: 13px 12px;
+  border: 1px solid #dce8de;
+  border-radius: 12px;
+  background: rgba(255,255,255,.72);
+}
+.donation-support-grid span {
+  color: #a27b36;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.donation-support-grid strong {
+  color: #244c35;
+  font-size: 12px;
+  line-height: 1.45;
+}
+#donate .bank-account-holder { margin-bottom: 12px; }
+#donate .bank-primary-details {
+  margin: 0 0 13px;
+  padding: 13px 15px;
+}
+#donate .bank-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+#donate .bank-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid #e5ece5;
+  border-radius: 10px;
+  background: #fbfdfb;
+}
+#donate .bank-details dt {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .55px;
+}
+#donate .bank-details dd { font-size: 12px; }
+#donate .bank-details .bank-address-row { grid-column: 1 / -1; }
+#donate .donate-transparency { margin-top: 14px; padding-top: 12px; }
+#donate .donate-transparency small { font-size: 10px !important; }
+@media (max-width: 1000px) and (min-width: 761px) {
+  #donate.donate-section { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .donation-support-grid { grid-template-columns: 1fr; }
+  .donation-support-grid > div { min-height: 0; flex-direction: row; align-items: center; }
+}
+@media (max-width: 760px) {
+  #donate.donate-section { grid-template-columns: 1fr; gap: 22px; }
+  .donation-support { margin-top: 22px; }
+  .donation-support-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .donation-support-grid > div { min-height: 80px; padding: 10px 9px; }
+  .donation-support-grid strong { font-size: 11px; }
+  #donate .bank-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 460px) {
+  .donation-support-grid { grid-template-columns: 1fr; }
+  .donation-support-grid > div { min-height: 0; flex-direction: row; align-items: center; gap: 12px; }
+  #donate .bank-details { grid-template-columns: 1fr; }
+  #donate .bank-details .bank-address-row { grid-column: auto; }
+}
