@@ -1611,346 +1611,6 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   letter-spacing: -.7px;
   text-wrap: balance;
 }
-.vgmf-founder-profile {
-  max-width: 1120px;
-  padding: clamp(22px, 3.2vw, 38px);
-  grid-template-columns: minmax(250px, 350px) minmax(0, 1fr);
-  gap: clamp(30px, 5vw, 64px);
-  border: 1px solid #e1ebe3;
-  border-radius: 26px;
-  background: linear-gradient(135deg, #ffffff 0%, #fbfdfb 100%);
-  box-shadow: 0 22px 60px rgba(24, 65, 49, .09), 0 3px 10px rgba(24, 65, 49, .035);
-  position: relative;
-  overflow: hidden;
-}
-.vgmf-founder-profile::before {
-  content: "";
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 4px;
-  background: linear-gradient(180deg, #28745c 0%, #b99a52 100%);
-}
-.vgmf-founder-image-wrap {
-  position: relative;
-  border-radius: 19px;
-  aspect-ratio: 4 / 4.7;
-  box-shadow: 0 14px 32px rgba(18, 63, 50, .16);
-  outline: 1px solid rgba(185,154,82,.55);
-  outline-offset: 5px;
-}
-.vgmf-founder-image {
-  object-position: center 20%;
-  transition: transform .55s ease;
-}
-.vgmf-founder-image-wrap:hover .vgmf-founder-image { transform: scale(1.025); }
-.vgmf-founder-bio { min-width: 0; }
-.vgmf-founder-bio .vgmf-kicker {
-  padding: 7px 12px;
-  border: 1px solid #eadfc7;
-  border-radius: 999px;
-  background: #fbf8f0;
-  color: #8d6d32;
-  letter-spacing: 1.55px;
-}
-.vgmf-founder-bio h3 {
-  margin: 17px 0 9px;
-  font-size: clamp(27px, 3.3vw, 40px);
-  letter-spacing: -.8px;
-  line-height: 1.16;
-  text-wrap: balance;
-}
-.vgmf-founder-bio h3::after {
-  content: "";
-  display: block;
-  width: 76px;
-  height: 3px;
-  margin-top: 14px;
-  border-radius: 4px;
-  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%);
-}
-.vgmf-founder-position {
-  display: inline-flex;
-  margin: 0 0 19px;
-  padding: 7px 12px;
-  border-radius: 7px;
-  background: #edf5ef;
-  color: #24634e;
-  font-size: 14px;
-  font-weight: 750;
-}
-.vgmf-founder-bio > p:last-child {
-  max-width: 690px;
-  color: #5e6d65;
-  font-size: 16px;
-  line-height: 1.9;
-  text-align: justify;
-  text-justify: inter-word;
-}
-.vgmf-founder-message {
-  max-width: 1120px;
-  margin: 32px auto 76px;
-  padding: clamp(28px, 4.2vw, 50px);
-  grid-template-columns: minmax(230px, .78fr) minmax(0, 1.5fr);
-  gap: clamp(28px, 5vw, 62px);
-  border: 1px solid rgba(211, 190, 139, .28);
-  border-radius: 25px;
-  background: radial-gradient(ellipse at 0% 0%, rgba(255,255,255,.09), transparent 45%), linear-gradient(125deg, #103d31 0%, #1b5a44 58%, #174a3a 100%);
-  box-shadow: 0 22px 52px rgba(18,63,50,.17);
-  position: relative;
-  overflow: hidden;
-}
-.vgmf-founder-message::after {
-  content: "“";
-  position: absolute;
-  top: -28px;
-  right: 26px;
-  color: rgba(231, 211, 162, .12);
-  font-family: Georgia, serif;
-  font-size: 190px;
-  line-height: 1;
-  pointer-events: none;
-}
-.vgmf-message-heading,
-.vgmf-message-copy { position: relative; z-index: 1; }
-.vgmf-message-heading .vgmf-kicker { color: #e1c98e; }
-.vgmf-message-heading h3 {
-  margin: 14px 0 26px;
-  font-size: clamp(25px, 2.8vw, 34px);
-  letter-spacing: -.35px;
-  line-height: 1.25;
-  text-wrap: balance;
-}
-.vgmf-message-signature {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 18px;
-}
-.vgmf-message-signature::before {
-  content: "";
-  width: 28px;
-  height: 2px;
-  background: #d6b76f;
-}
-.vgmf-message-copy {
-  padding-left: clamp(22px, 3vw, 36px);
-  border-left: 2px solid rgba(214,183,111,.85);
-}
-.vgmf-message-copy p {
-  color: #edf4ef;
-  font-size: 15px;
-  line-height: 1.95;
-  text-align: justify;
-  text-justify: inter-word;
-}
-@media (max-width: 760px) {
-  .vgmf-leadership-section { padding-top: 54px; }
-  .vgmf-founder-profile { grid-template-columns: 1fr; padding: 24px 20px 26px; gap: 25px; }
-  .vgmf-founder-image-wrap { width: min(100%, 300px); margin: 4px auto 8px; }
-  .vgmf-founder-bio { text-align: center; }
-  .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
-  .vgmf-founder-bio > p:last-child { text-align: left; }
-  .vgmf-founder-message { grid-template-columns: 1fr; gap: 22px; margin: 24px auto 56px; padding: 28px 23px; }
-  .vgmf-message-heading { text-align: center; }
-  .vgmf-message-signature { justify-content: center; }
-  .vgmf-message-copy { padding: 20px 0 0; border-left: 0; border-top: 2px solid rgba(214,183,111,.85); }
-  .vgmf-message-copy p { text-align: left; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .vgmf-founder-image { transition: none; }
-}
-
-
-/* Founder message: one unified premium panel with a right-aligned sign-off */
-.vgmf-founder-message {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  max-width: 1120px;
-  margin: 32px auto 76px;
-  padding: clamp(28px, 4.2vw, 52px);
-  border: 1.5px solid #b99a52;
-  border-radius: 24px;
-  background:
-    radial-gradient(ellipse at 8% 0%, rgba(255,255,255,.085), transparent 42%),
-    linear-gradient(128deg, #103d31 0%, #1b5a44 58%, #174a3a 100%);
-  box-shadow: 0 22px 52px rgba(18,63,50,.17), inset 0 0 0 4px rgba(185,154,82,.07);
-}
-.vgmf-message-heading {
-  width: 100%;
-  text-align: center;
-  margin: 0 0 24px;
-}
-.vgmf-message-heading .vgmf-kicker {
-  display: inline-block;
-  color: #e1c98e;
-  letter-spacing: 1.8px;
-}
-.vgmf-message-heading h3 {
-  max-width: 760px;
-  margin: 13px auto 0;
-  color: #fff;
-  font-size: clamp(25px, 3vw, 36px);
-  line-height: 1.28;
-  text-wrap: balance;
-}
-.vgmf-message-copy {
-  width: 100%;
-  padding: 24px 0 0;
-  border: 0;
-  border-top: 1px solid rgba(214,183,111,.72);
-}
-.vgmf-message-copy p {
-  margin: 0 0 18px;
-  color: #edf4ef;
-  font-size: 15px;
-  line-height: 1.95;
-  text-align: justify;
-  text-justify: inter-word;
-}
-.vgmf-message-copy p:last-child { margin-bottom: 0; }
-.vgmf-message-signoff {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  width: 100%;
-  margin-top: 30px;
-  text-align: right;
-}
-.vgmf-message-signature {
-  display: block;
-  width: min(100%, 300px);
-  margin: 0 0 7px;
-  padding-top: 12px;
-  border-top: 1.5px solid #d8bd7c;
-  color: #fff;
-  font-size: 18px;
-  font-weight: 800;
-  line-height: 1.4;
-  text-align: right;
-}
-.vgmf-message-signature::before { content: none; display: none; }
-.vgmf-message-role {
-  width: min(100%, 300px);
-  color: #dfc58e;
-  font-size: 13px;
-  line-height: 1.6;
-  text-align: center;
-}
-@media (max-width: 760px) {
-  .vgmf-founder-message {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-    margin: 24px auto 56px;
-    padding: 27px 22px;
-    border-radius: 20px;
-  }
-  .vgmf-message-heading { margin-bottom: 20px; text-align: center; }
-  .vgmf-message-copy {
-    padding: 20px 0 0;
-    border: 0;
-    border-top: 1px solid rgba(214,183,111,.72);
-  }
-  .vgmf-message-copy p { text-align: left; }
-  .vgmf-message-signoff {
-    align-items: flex-end;
-    margin-top: 26px;
-    text-align: right;
-  }
-  .vgmf-message-signature { text-align: right; }
-  .vgmf-message-role { text-align: center; }
-}
-
-
-/* Founder message label underline and formal three-line sign-off */
-.vgmf-message-heading .vgmf-kicker {
-  position: relative;
-  padding-bottom: 10px;
-  text-decoration: none;
-}
-.vgmf-message-heading .vgmf-kicker::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  width: 76px;
-  height: 2px;
-  transform: translateX(-50%);
-  border-radius: 2px;
-  background: linear-gradient(90deg, rgba(216,189,124,.35), #d8bd7c, rgba(216,189,124,.35));
-}
-.vgmf-message-signoff {
-  gap: 2px;
-}
-.vgmf-message-signature {
-  margin-bottom: 4px;
-}
-.vgmf-message-role {
-  color: #dfc58e;
-  font-weight: 650;
-}
-.vgmf-message-organisation {
-  display: block;
-  width: min(100%, 300px);
-  color: #edf4ef;
-  font-size: 13px;
-  line-height: 1.6;
-  text-align: center;
-}
-
-
-/* Founder sign-off: right-aligned block with centered role and organisation */
-.vgmf-message-signoff {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  width: 300px;
-  max-width: 100%;
-  margin: 30px 0 0 auto;
-  gap: 2px;
-  text-align: right;
-}
-.vgmf-message-signature {
-  width: 100%;
-  margin: 0 0 4px;
-  text-align: right;
-}
-.vgmf-message-role,
-.vgmf-message-organisation {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  text-align: center;
-}
-@media (max-width: 760px) {
-  .vgmf-message-signoff {
-    width: min(300px, 100%);
-    margin: 26px 0 0 auto;
-    align-items: stretch;
-  }
-  .vgmf-message-signature { text-align: right; }
-  .vgmf-message-role,
-  .vgmf-message-organisation { text-align: center; }
-}
-
-
-/* Improve bilingual Founder Message label readability, especially Hindi */
-.vgmf-message-heading .vgmf-kicker {
-  font-size: clamp(16px, 1.3vw, 18px);
-  letter-spacing: .25px;
-  line-height: 1.6;
-  font-weight: 800;
-}
-@media (max-width: 760px) {
-  .vgmf-message-heading .vgmf-kicker {
-    font-size: 16px;
-    letter-spacing: .15px;
-  }
-}
-
-
-
 /* =========================================================
    Founder profile and message — consolidated layout
    ========================================================= */
@@ -1989,6 +1649,13 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   box-shadow: none;
   overflow: visible;
 }
+.vgmf-founder-layout .vgmf-founder-profile::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: linear-gradient(180deg, #28745c 0%, #b99a52 100%);
+}
 .vgmf-founder-layout .vgmf-founder-image-wrap {
   display: block;
   width: 100%;
@@ -1998,6 +1665,8 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   aspect-ratio: 4 / 5;
   border-radius: 14px;
   box-shadow: 0 8px 22px rgba(18, 63, 50, .14);
+  outline: 1px solid rgba(185, 154, 82, .55);
+  outline-offset: 5px;
   overflow: hidden;
 }
 .vgmf-founder-layout .vgmf-founder-image {
@@ -2006,6 +1675,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   height: 100%;
   object-fit: cover;
   object-position: center 20%;
+  transition: transform .55s ease;
+}
+.vgmf-founder-layout .vgmf-founder-image-wrap:hover .vgmf-founder-image {
+  transform: scale(1.025);
 }
 .vgmf-founder-layout .vgmf-founder-bio {
   display: block;
@@ -2023,12 +1696,29 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   white-space: nowrap;
   overflow-wrap: normal;
 }
+.vgmf-founder-layout .vgmf-founder-bio h3::after {
+  content: "";
+  display: block;
+  width: 58px;
+  height: 2px;
+  margin-top: 10px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #28745c 0%, #b99a52 100%);
+}
 .vgmf-founder-layout .vgmf-founder-position {
+  display: inline-flex;
   margin: 0 0 8px;
+  padding: 6px 9px;
+  border-radius: 7px;
+  background: #edf5ef;
+  color: #24634e;
   font-size: 12px;
+  font-weight: 750;
 }
 .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
+  max-width: 690px;
   margin: 0;
+  color: #5e6d65;
   font-size: 13px;
   line-height: 1.72;
   text-align: left;
@@ -2041,16 +1731,24 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 .vgmf-founder-layout .vgmf-message-heading .vgmf-kicker {
   position: relative;
+  position: relative;
+  padding-bottom: 10px;
   color: #e1c98e;
   font-size: 15px;
   font-weight: 800;
   letter-spacing: .8px;
   line-height: 1.5;
 }
-.vgmf-founder-layout .vgmf-message-heading .vgmf-kicker::after {
+ .vgmf-founder-layout .vgmf-message-heading .vgmf-kicker::after {
+  content: "";
+  position: absolute;
   left: 0;
+  bottom: 0;
   width: 64px;
+  height: 2px;
   transform: none;
+  border-radius: 2px;
+  background: linear-gradient(90deg, rgba(216, 189, 124, .35), #d8bd7c, rgba(216, 189, 124, .35));
 }
 .vgmf-founder-layout .vgmf-message-heading h3 {
   display: block;
@@ -2064,6 +1762,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   text-align: left;
   white-space: nowrap;
   text-wrap: nowrap;
+}
+ .vgmf-founder-layout .vgmf-founder-message::after {
+  content: none;
+  display: none;
 }
 .vgmf-founder-layout .vgmf-message-copy {
   display: block;
@@ -2121,6 +1823,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   font-weight: 800;
   line-height: 1.4;
   text-align: center;
+}
+.vgmf-founder-layout .vgmf-message-signature::before {
+  content: none;
+  display: none;
 }
 .vgmf-founder-layout .vgmf-message-role,
 .vgmf-founder-layout .vgmf-message-organisation {
@@ -2329,6 +2035,11 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   html[lang="en"] .vgmf-founder-layout .vgmf-message-copy-rest p {
     margin-bottom: 11px;
   }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .vgmf-founder-layout .vgmf-founder-image { transition: none; }
 }
 
 /* Contact information: compact two-column card, stacked on small screens. */
