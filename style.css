@@ -2581,3 +2581,20 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   outline: 3px solid #fff;
   outline-offset: -3px;
 }
+
+
+/* Accessibility contrast refinements based on Lighthouse mobile audit. */
+.activity-photo-card > small {
+  color: #40564b;
+}
+.approach-points b,
+.legal-grid article > span {
+  color: #76551f;
+}
+.donate-copy > p:not(.eyebrow),
+.donate-note p {
+  color: #465b50;
+}
+.donate-note small {
+  color: #59471f;
+}
