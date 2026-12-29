@@ -3253,3 +3253,107 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   .vgmf-founder-layout .vgmf-founder-message { padding: 0 10px 10px !important; }
   .vgmf-founder-layout .vgmf-message-heading { padding-top: 12px !important; }
 }
+
+
+/* Final responsive refinement: compact founder profile and proportionate brand marks */
+@media (max-width: 1024px) {
+  .vgmf-founder-layout .vgmf-founder-top {
+    grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr) !important;
+    align-items: start !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-profile {
+    align-self: start !important;
+    align-content: start !important;
+    grid-auto-rows: min-content !important;
+    height: fit-content !important;
+    min-height: 0 !important;
+    padding: 12px !important;
+    gap: 12px !important;
+    overflow: visible !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-image-wrap {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    aspect-ratio: 4 / 3 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-image {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center 24% !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio {
+    align-self: start !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio h3 {
+    margin: 2px 0 8px !important;
+    font-size: clamp(13px, 2.1vw, 18px) !important;
+    line-height: 1.28 !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-position {
+    margin: 0 0 8px !important;
+    font-size: clamp(10px, 1.5vw, 12px) !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
+    margin: 0 !important;
+    font-size: clamp(10px, 1.45vw, 12px) !important;
+    line-height: 1.55 !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-message {
+    align-self: start !important;
+    padding: 0 14px 12px !important;
+  }
+  .vgmf-founder-layout .vgmf-message-heading {
+    padding-top: 14px !important;
+  }
+  .vgmf-founder-layout .vgmf-message-copy p {
+    font-size: clamp(10px, 1.5vw, 12px) !important;
+    line-height: 1.55 !important;
+  }
+  .vgmf-founder-layout > .vgmf-message-continuation {
+    border-top: 1px solid rgba(185,154,82,.38) !important;
+    padding: 14px 18px 22px !important;
+  }
+}
+@media (max-width: 420px) {
+  .vgmf-founder-layout .vgmf-founder-top {
+    grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr) !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-profile {
+    padding: 9px !important;
+    gap: 9px !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-message {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+  }
+}
+
+/* Increase header and footer logo presence without distorting the emblem */
+.site-header .brand-logo {
+  width: 66px !important;
+  height: 66px !important;
+}
+.footer-logo {
+  flex: 0 0 76px !important;
+  width: 76px !important;
+  height: 76px !important;
+}
+@media (max-width: 760px) {
+  .site-header .brand-logo {
+    width: 54px !important;
+    height: 54px !important;
+  }
+  .footer-logo {
+    flex-basis: 68px !important;
+    width: 68px !important;
+    height: 68px !important;
+  }
+}
