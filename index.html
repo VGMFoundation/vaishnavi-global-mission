@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=activity-label-contrast-20261229-2">
+  <link rel="stylesheet" href="style.css?v=bank-details-20261229-1">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -354,9 +354,23 @@
       </div>
       <aside class="donate-note">
         <span class="donate-icon" aria-hidden="true">♡</span>
-        <h3 data-en="Transparent giving" data-hi="पारदर्शी दान">Transparent giving</h3>
-        <p data-en="Please obtain an official receipt for every contribution. Online payment processing will be enabled only after payment-provider verification and compliance checks." data-hi="हर योगदान के लिए आधिकारिक रसीद अवश्य प्राप्त करें। ऑनलाइन भुगतान सुविधा Payment Provider की सत्यापन और अनुपालन जाँच के बाद ही शुरू की जाएगी।">Please obtain an official receipt for every contribution. Online payment processing will be enabled only after payment-provider verification and compliance checks.</p>
-        <small data-en="Any tax benefit depends on the applicable approval, validity period, donor eligibility and law. Please verify before claiming a deduction." data-hi="कोई भी कर लाभ लागू स्वीकृति, वैधता अवधि, दानदाता की पात्रता और कानून पर निर्भर करेगा। कर-कटौती का दावा करने से पहले इसकी पुष्टि करें।">Any tax benefit depends on the applicable approval, validity period, donor eligibility and law. Please verify before claiming a deduction.</small>
+        <h3 data-en="Official bank transfer details" data-hi="आधिकारिक बैंक ट्रांसफर विवरण">Official bank transfer details</h3>
+        <p class="bank-account-name">VAISHNAVI GLOBAL MISSION FOUNDATION</p>
+        <dl class="bank-details">
+          <div><dt data-en="Bank" data-hi="बैंक">Bank</dt><dd>Punjab National Bank</dd></div>
+          <div><dt data-en="Branch" data-hi="शाखा">Branch</dt><dd>Garhwa (Jharkhand)</dd></div>
+          <div><dt data-en="City" data-hi="शहर">City</dt><dd>Garhwa</dd></div>
+          <div><dt data-en="Branch address" data-hi="शाखा का पता">Branch address</dt><dd>1st Floor, Ranka More, Garhwa, Jharkhand – 822114, India</dd></div>
+          <div><dt>IFSC</dt><dd>PUNB0405100</dd></div>
+          <div><dt data-en="Account number" data-hi="खाता संख्या">Account number</dt><dd>4051002100008519</dd></div>
+        </dl>
+        <button class="btn btn-primary bank-copy-button" type="button" id="copy-bank-details" data-en="Copy bank details" data-hi="बैंक विवरण कॉपी करें">Copy bank details</button>
+        <p class="bank-copy-status" id="bank-copy-status" role="status" aria-live="polite"></p>
+        <div class="donate-transparency">
+          <h3 data-en="Transparent giving" data-hi="पारदर्शी दान">Transparent giving</h3>
+          <p data-en="Please obtain an official receipt for every contribution. Online payment processing will be enabled only after payment-provider verification and compliance checks." data-hi="हर योगदान के लिए आधिकारिक रसीद अवश्य प्राप्त करें। ऑनलाइन भुगतान सुविधा Payment Provider की सत्यापन और अनुपालन जाँच के बाद ही शुरू की जाएगी।">Please obtain an official receipt for every contribution. Online payment processing will be enabled only after payment-provider verification and compliance checks.</p>
+          <small data-en="Any tax benefit depends on the applicable approval, validity period, donor eligibility and law. Please verify before claiming a deduction." data-hi="कोई भी कर लाभ लागू स्वीकृति, वैधता अवधि, दानदाता की पात्रता और कानून पर निर्भर करेगा। कर-कटौती का दावा करने से पहले इसकी पुष्टि करें।">Any tax benefit depends on the applicable approval, validity period, donor eligibility and law. Please verify before claiming a deduction.</small>
+        </div>
       </aside>
     </section>
 
@@ -496,7 +510,7 @@
     <div class="footer-links"><a href="#legal" data-en="Registration" data-hi="पंजीकरण">Registration</a><a href="privacy.html" data-en="Privacy Policy" data-hi="गोपनीयता नीति">Privacy Policy</a><a href="terms.html" data-en="Website Terms" data-hi="वेबसाइट की शर्तें">Website Terms</a><a href="mailto:vaishnaviglobalngo@gmail.com" data-en="Email us" data-hi="ईमेल करें">Email us</a></div>
     <small><span class="copyright-main">© <span id="year"></span> Vaishnavi Global Mission Foundation.</span><br><span data-en="All rights reserved." data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span></small>
   </footer>
-  <script src="script.js?v=founder-layout-restore-1"></script>
+  <script src="script.js?v=bank-copy-20261229-1"></script>
   <script>
   (() => {
     "use strict";
