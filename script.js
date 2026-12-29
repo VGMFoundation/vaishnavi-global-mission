@@ -219,4 +219,27 @@
 
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
+
+  const copyBankButton = document.getElementById("copy-bank-details");
+  if (copyBankButton) {
+    copyBankButton.addEventListener("click", async () => {
+      const bankText = [
+        "Account Holder: VAISHNAVI GLOBAL MISSION FOUNDATION",
+        "Bank: Punjab National Bank",
+        "Branch: Garhwa (Jharkhand)",
+        "City: Garhwa",
+        "Branch Address: 1st Floor, Ranka More, Garhwa, Jharkhand - 822114, India",
+        "IFSC: PUNB0405100",
+        "Account Number: 4051002100008519"
+      ].join("\\n");
+      const status = document.getElementById("bank-copy-status");
+      try {
+        await navigator.clipboard.writeText(bankText);
+        if (status) status.textContent = document.documentElement.lang === "hi" ? "बैंक विवरण कॉपी हो गए।" : "Bank details copied.";
+      } catch (error) {
+        if (status) status.textContent = document.documentElement.lang === "hi" ? "कॉपी नहीं हो सका। कृपया विवरण मैन्युअली कॉपी करें।" : "Copy unavailable. Please copy the details manually.";
+      }
+    });
+  }
+
 })();
