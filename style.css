@@ -2524,3 +2524,19 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-bottom: 12px !important;
   }
 }
+
+
+/* Keep the institutional description on one line on wider screens. */
+#legal .section-heading {
+  width: 100%;
+  max-width: none;
+}
+#legal .legal-intro {
+  font-size: 14px;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  #legal .legal-intro {
+    white-space: normal;
+  }
+}
