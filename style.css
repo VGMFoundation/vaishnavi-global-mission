@@ -820,7 +820,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   position:relative;
   isolation:isolate;
   overflow:hidden;
-  padding-top:20px;padding-bottom:22px;
+  padding-top:0;padding-bottom:0;
   background:
     radial-gradient(circle at 8% 90%,rgba(225,190,119,.12),transparent 25%),
     radial-gradient(circle at 92% 8%,rgba(126,180,146,.14),transparent 28%),
@@ -858,7 +858,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 @media(max-width:760px){
   .approach-section{grid-template-columns:1fr;gap:26px}
   .approach-points{padding-left:18px}
-  .involvement-section{padding-top:6px;padding-bottom:8px}
+  .involvement-section{padding-top:0;padding-bottom:0}
 }
 
 
