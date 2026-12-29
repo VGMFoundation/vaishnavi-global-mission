@@ -2404,3 +2404,23 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Keep the footer copyright in the intended two-line format at every viewport. */
+.footer > small {
+  max-width: 280px;
+}
+.footer > small .copyright-main {
+  white-space: nowrap;
+}
+
+/* Reserve enough width for the complete first copyright line in desktop-site mode. */
+@media (min-width: 900px) and (max-width: 1024px) {
+  .footer {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .9fr) minmax(220px, .8fr) !important;
+  }
+  .footer > small {
+    min-width: 220px;
+    max-width: 280px;
+  }
+}
