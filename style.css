@@ -2598,3 +2598,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 .donate-note small {
   color: #59471f;
 }
+
+/* Ensure the completed-activity label overrides the later generic programme-card small styling. */
+.programme-highlights .activity-photo-card > small {
+  color: #59471f;
+  background: #fbf7ed;
+  border-color: #e5d8b9;
+}
