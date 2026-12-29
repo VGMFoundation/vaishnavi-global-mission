@@ -3386,3 +3386,31 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-bottom: 0 !important;
   }
 }
+
+
+/* Remove the inherited stretched row that leaves a blank block under founder photo */
+@media (max-width: 1024px) {
+  .vgmf-founder-layout .vgmf-founder-profile {
+    grid-template-rows: min-content min-content !important;
+    grid-auto-rows: min-content !important;
+    grid-auto-flow: row !important;
+    align-content: start !important;
+    justify-content: start !important;
+    place-content: start !important;
+    height: auto !important;
+    min-height: 0 !important;
+    row-gap: 10px !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-image-wrap {
+    align-self: start !important;
+    aspect-ratio: 4 / 3 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .vgmf-founder-layout .vgmf-founder-bio {
+    align-self: start !important;
+    grid-row: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+}
