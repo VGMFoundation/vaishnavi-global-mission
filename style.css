@@ -2473,3 +2473,54 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-bottom: 12px;
   }
 }
+
+
+/* Match the compact vertical rhythm of the involvement section across all main content sections. */
+#about.section,
+#founder-message.section,
+#focus.section,
+#programmes.section,
+#approach.section,
+#donate.section,
+#vision-mission.section,
+#objectives.section,
+#legal.section,
+#contact.section {
+  padding-top: 18px !important;
+  padding-bottom: 18px !important;
+}
+#about > .section-heading,
+#focus > .section-heading,
+#programmes > .section-heading,
+#founder-message > .vgmf-leadership-intro,
+#legal > .section-heading {
+  margin-bottom: 14px !important;
+}
+#vision-mission .container > h2 {
+  margin-bottom: 14px !important;
+}
+@media (max-width: 760px) {
+  #about.section,
+  #founder-message.section,
+  #focus.section,
+  #programmes.section,
+  #approach.section,
+  #donate.section,
+  #vision-mission.section,
+  #objectives.section,
+  #legal.section,
+  #contact.section {
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+  }
+  #about > .section-heading,
+  #focus > .section-heading,
+  #programmes > .section-heading,
+  #founder-message > .vgmf-leadership-intro,
+  #legal > .section-heading {
+    margin-bottom: 12px !important;
+  }
+  #vision-mission .container > h2 {
+    margin-bottom: 12px !important;
+  }
+}
