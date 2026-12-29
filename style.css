@@ -3357,3 +3357,32 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     height: 68px !important;
   }
 }
+
+
+/* Mobile Founder message typography: preserve laptop-style justified paragraph flow */
+@media (max-width: 1024px) {
+  .vgmf-founder-layout .vgmf-message-copy,
+  .vgmf-founder-layout .vgmf-message-copy-rest {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    text-align: left !important;
+  }
+  .vgmf-founder-layout .vgmf-message-copy p,
+  .vgmf-founder-layout .vgmf-message-copy-rest p {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 12px !important;
+    text-align: justify !important;
+    text-align-last: auto !important;
+    text-justify: inter-word !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: none !important;
+    line-height: 1.65 !important;
+  }
+  .vgmf-founder-layout .vgmf-message-copy p:last-child,
+  .vgmf-founder-layout .vgmf-message-copy-rest p:last-child {
+    margin-bottom: 0 !important;
+  }
+}
