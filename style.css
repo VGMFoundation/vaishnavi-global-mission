@@ -2126,7 +2126,6 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 .footer {
   padding: 20px 7%;
-  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) auto;
   gap: clamp(18px, 2.5vw, 32px);
 }
 .footer-brand-lockup {
