@@ -2540,3 +2540,44 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     white-space: normal;
   }
 }
+
+
+/* Accessibility: enlarge hero slideshow controls without enlarging the visible indicators */
+.hero-slide-controls {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.hero-slide-controls .hero-slide-dot {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  display: inline-grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.hero-slide-controls .hero-slide-dot::before {
+  content: "";
+  display: block;
+  width: 9px;
+  height: 9px;
+  border: 1px solid rgba(255,255,255,.95);
+  border-radius: 50%;
+  background: rgba(255,255,255,.58);
+  transition: width .2s ease, background .2s ease;
+}
+.hero-slide-controls .hero-slide-dot.is-active::before {
+  width: 23px;
+  height: 9px;
+  border-radius: 8px;
+  background: #fff;
+}
+.hero-slide-controls .hero-slide-dot:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: -3px;
+}
