@@ -3525,3 +3525,56 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     padding-right: 10px !important;
   }
 }
+
+
+/* English mobile typography refinement: natural wrapping, no stretched word spacing */
+@media (max-width: 760px) {
+  html[lang="en"] .vgmf-founder-layout .vgmf-founder-bio h3 {
+    font-size: clamp(13px, 3.5vw, 17px) !important;
+    line-height: 1.25 !important;
+    letter-spacing: -0.25px !important;
+    overflow-wrap: anywhere !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-founder-bio > p {
+    font-size: clamp(10px, 2.55vw, 12px) !important;
+    line-height: 1.5 !important;
+    text-align: left !important;
+    overflow-wrap: break-word !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-heading {
+    padding-top: 12px !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-heading .vgmf-kicker {
+    font-size: clamp(8px, 2vw, 10px) !important;
+    letter-spacing: .7px !important;
+    line-height: 1.35 !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-heading h3 {
+    font-size: clamp(13px, 3.3vw, 17px) !important;
+    line-height: 1.28 !important;
+    letter-spacing: -.2px !important;
+    text-align: left !important;
+    text-wrap: pretty !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-copy p,
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-copy-rest p {
+    width: auto !important;
+    max-width: 100% !important;
+    font-size: clamp(10px, 2.45vw, 12px) !important;
+    line-height: 1.55 !important;
+    text-align: left !important;
+    text-align-last: auto !important;
+    text-justify: auto !important;
+    word-spacing: normal !important;
+    letter-spacing: normal !important;
+    word-break: normal !important;
+    overflow-wrap: break-word !important;
+    hyphens: auto !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-copy p {
+    margin-bottom: 10px !important;
+  }
+  html[lang="en"] .vgmf-founder-layout .vgmf-message-copy-rest p {
+    margin-bottom: 11px !important;
+  }
+}
