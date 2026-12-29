@@ -1950,221 +1950,81 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 }
 
 
-/* Founder section: compact full-width profile + message layout */
+
+/* =========================================================
+   Founder profile and message — consolidated layout
+   ========================================================= */
 .vgmf-founder-layout {
-  width: min(100%, 1400px);
-  margin: 0 auto 64px;
-  display: grid;
-  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
-  align-items: stretch;
-  gap: clamp(16px, 2vw, 26px);
-}
-.vgmf-founder-layout .vgmf-founder-profile {
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-  height: 100%;
-  margin: 0;
-  padding: clamp(18px, 2vw, 26px);
-  grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
-  align-content: start;
-  align-items: start;
-  gap: clamp(14px, 1.6vw, 22px);
-}
-.vgmf-founder-layout .vgmf-founder-image-wrap {
-  width: 100%;
-  margin: 0;
-  aspect-ratio: 3 / 4;
-}
-.vgmf-founder-layout .vgmf-founder-bio h3 {
-  margin-top: 2px;
-  font-size: clamp(21px, 2vw, 29px);
-  overflow-wrap: anywhere;
-}
-.vgmf-founder-layout .vgmf-founder-bio .vgmf-founder-position {
-  margin-bottom: 12px;
-  font-size: 13px;
-}
-.vgmf-founder-layout .vgmf-founder-bio > p:last-child {
-  font-size: 14px;
-  line-height: 1.75;
-}
-.vgmf-founder-layout .vgmf-founder-message {
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-  height: 100%;
-  margin: 0;
-  padding: clamp(22px, 2.5vw, 34px);
-}
-.vgmf-founder-layout .vgmf-message-heading { margin-bottom: 18px; }
-.vgmf-founder-layout .vgmf-message-heading h3 {
-  font-size: clamp(22px, 2.2vw, 29px);
-  margin-top: 10px;
-}
-.vgmf-founder-layout .vgmf-message-copy {
-  padding-top: 18px;
-}
-.vgmf-founder-layout .vgmf-message-copy p {
-  font-size: 14px;
-  line-height: 1.75;
-  margin-bottom: 13px;
-}
-.vgmf-founder-layout .vgmf-message-signoff {
-  width: 230px;
-  max-width: 100%;
-  margin: 24px 0 0 auto;
-  align-items: center;
-  gap: 1px;
-  text-align: center;
-}
-.vgmf-founder-layout .vgmf-message-signature {
-  width: 100%;
-  margin: 0 0 2px;
-  padding-top: 5px;
-  border-top: 1px solid #d8bd7c;
-  text-align: center;
-  font-size: 15px;
-  font-weight: 700;
-}
-.vgmf-founder-layout .vgmf-message-role,
-.vgmf-founder-layout .vgmf-message-organisation {
-  width: 100%;
-  text-align: center;
-  font-size: 12px;
-  line-height: 1.5;
-}
-@media (max-width: 980px) {
-  .vgmf-founder-layout {
-    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
-    gap: 14px;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-columns: 1fr;
-    gap: 16px;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: min(100%, 190px);
-    margin: 0 auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio { text-align: center; }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
-  .vgmf-founder-layout .vgmf-founder-bio > p:last-child { text-align: left; }
-}
-@media (max-width: 760px) {
-  .vgmf-founder-layout {
-    grid-template-columns: 1fr;
-    gap: 18px;
-    margin-bottom: 54px;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-columns: minmax(110px, .7fr) minmax(0, 1.3fr);
-    align-items: start;
-    padding: 20px;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap { width: 100%; margin: 0; }
-  .vgmf-founder-layout .vgmf-founder-bio { text-align: left; }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: 0; }
-  .vgmf-founder-layout .vgmf-founder-message {
-    height: auto;
-    margin: 0;
-    padding: 26px 22px;
-  }
-  .vgmf-founder-layout .vgmf-message-signoff { margin: 24px 0 0 auto; }
-}
-@media (max-width: 460px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-columns: 1fr;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: min(100%, 220px);
-    margin: 0 auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio { text-align: center; }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after { margin-left: auto; margin-right: auto; }
-}
-
-/* Keep the founder profile compact rather than stretching empty space */
-.vgmf-founder-layout .vgmf-founder-profile {
-  height: auto;
-  align-self: start;
-}
-.vgmf-founder-layout .vgmf-message-signature {
-  text-align: center;
-}
-
-
-/* ===== Founder leadership: corrected editorial two-column + full-width message ===== */
-/* The wrapper must not become a grid cell: its profile and message are the two top cells. */
-.vgmf-founder-layout {
+  display: flow-root;
+  position: relative;
   width: min(100%, 1360px);
   margin: 0 auto 58px;
-  display: grid;
-  grid-template-columns: minmax(290px, .78fr) minmax(0, 1.22fr);
-  align-items: start;
-  column-gap: clamp(18px, 2.2vw, 30px);
-  row-gap: 0;
+  overflow: hidden;
+  border: 1px solid rgba(185, 154, 82, .72);
+  border-radius: 20px;
+  background: #174a3a;
+  box-shadow: 0 16px 40px rgba(18, 63, 50, .14);
 }
-.vgmf-founder-top {
+.vgmf-founder-layout .vgmf-founder-top,
+.vgmf-founder-layout .vgmf-founder-message {
   display: contents;
 }
 .vgmf-founder-layout .vgmf-founder-profile {
-  grid-column: 1;
-  grid-row: 1;
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-  margin: 0;
-  padding: clamp(20px, 2vw, 28px);
-  display: grid;
-  grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
-  align-items: start;
-  gap: clamp(14px, 1.5vw, 20px);
-  border: 1px solid #dce8df;
-  border-radius: 20px;
-  background: linear-gradient(145deg, #fff 0%, #f8fbf8 100%);
-  box-shadow: 0 12px 34px rgba(20,59,54,.085);
   position: relative;
-  overflow: hidden;
-}
-.vgmf-founder-layout .vgmf-founder-profile::before {
-  width: 4px;
+  float: left;
+  display: grid;
+  width: 45%;
+  max-width: 560px;
+  height: auto;
+  min-width: 0;
+  margin: 0 26px 18px 0;
+  padding: 22px;
+  grid-template-columns: minmax(145px, .72fr) minmax(0, 1.28fr);
+  align-items: start;
+  align-content: start;
+  gap: 20px;
+  border: 0;
+  border-radius: 0;
+  background: linear-gradient(145deg, #fff 0%, #f3f8f3 100%);
+  box-shadow: none;
+  overflow: visible;
 }
 .vgmf-founder-layout .vgmf-founder-image-wrap {
+  display: block;
   width: 100%;
   max-width: 190px;
+  height: auto;
   margin: 0;
   aspect-ratio: 4 / 5;
   border-radius: 14px;
-  outline: 0;
-  box-shadow: 0 8px 22px rgba(18,63,50,.14);
+  box-shadow: 0 8px 22px rgba(18, 63, 50, .14);
   overflow: hidden;
 }
 .vgmf-founder-layout .vgmf-founder-image {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 20%;
 }
 .vgmf-founder-layout .vgmf-founder-bio {
+  display: block;
+  width: auto;
   min-width: 0;
+  margin: 0;
+  padding: 0;
   text-align: left;
 }
 .vgmf-founder-layout .vgmf-founder-bio h3 {
-  margin: 3px 0 9px;
-  font-size: clamp(20px, 1.8vw, 27px);
-  line-height: 1.2;
-  letter-spacing: -.45px;
-  overflow-wrap: anywhere;
-}
-.vgmf-founder-layout .vgmf-founder-bio h3::after {
-  width: 58px;
-  height: 2px;
-  margin-top: 10px;
+  margin: 2px 0 8px;
+  font-size: clamp(18px, 1.8vw, 26px);
+  line-height: 1.28;
+  letter-spacing: -.35px;
+  white-space: nowrap;
+  overflow-wrap: normal;
 }
 .vgmf-founder-layout .vgmf-founder-position {
-  margin: 0 0 12px;
-  padding: 6px 9px;
+  margin: 0 0 8px;
   font-size: 12px;
 }
 .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
@@ -2173,48 +2033,43 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   line-height: 1.72;
   text-align: left;
 }
-.vgmf-founder-layout .vgmf-founder-message {
-  grid-column: 2;
-  grid-row: 1;
-  width: 100%;
-  max-width: none;
-  min-width: 0;
-  min-height: 100%;
-  margin: 0;
-  padding: clamp(22px, 2.3vw, 32px);
-  border: 1px solid rgba(185,154,82,.55);
-  border-radius: 20px 20px 0 0;
-  background:
-    radial-gradient(ellipse at 8% 0%, rgba(255,255,255,.09), transparent 42%),
-    linear-gradient(128deg, #103d31 0%, #1b5a44 58%, #174a3a 100%);
-  box-shadow: 0 14px 34px rgba(18,63,50,.14);
-  position: relative;
-}
 .vgmf-founder-layout .vgmf-message-heading {
-  margin: 0 0 17px;
+  display: block;
+  margin: 0 0 10px;
+  padding: 24px 30px 0;
   text-align: left;
 }
 .vgmf-founder-layout .vgmf-message-heading .vgmf-kicker {
+  position: relative;
+  color: #e1c98e;
   font-size: 15px;
+  font-weight: 800;
   letter-spacing: .8px;
   line-height: 1.5;
 }
 .vgmf-founder-layout .vgmf-message-heading .vgmf-kicker::after {
   left: 0;
-  transform: none;
   width: 64px;
+  transform: none;
 }
 .vgmf-founder-layout .vgmf-message-heading h3 {
-  margin: 11px 0 0;
+  display: block;
+  width: 100%;
   max-width: none;
-  font-size: clamp(21px, 2vw, 28px);
+  margin: 10px 0 0;
+  color: #fff;
+  font-size: clamp(17px, 1.65vw, 25px);
   line-height: 1.3;
+  letter-spacing: -.2px;
   text-align: left;
+  white-space: nowrap;
+  text-wrap: nowrap;
 }
 .vgmf-founder-layout .vgmf-message-copy {
-  padding: 15px 0 0;
+  display: block;
+  margin: 0;
+  padding: 0 30px;
   border: 0;
-  border-top: 1px solid rgba(214,183,111,.65);
 }
 .vgmf-founder-layout .vgmf-message-copy p,
 .vgmf-founder-layout .vgmf-message-copy-rest p {
@@ -2230,1356 +2085,413 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   margin-bottom: 0;
 }
 .vgmf-founder-layout > .vgmf-message-continuation {
-  grid-column: 1 / -1;
-  grid-row: 2;
+  display: block;
+  clear: none;
   width: 100%;
   margin: 0;
-  padding: 24px clamp(24px, 3vw, 42px) 28px;
-  border: 1px solid rgba(185,154,82,.55);
-  border-top: 1px solid rgba(214,183,111,.48);
-  border-radius: 0 0 20px 20px;
-  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
-  box-shadow: 0 14px 34px rgba(18,63,50,.12);
+  padding: 0 30px 28px;
+  border: 0;
+  border-radius: 0 0 18px 18px;
+  background: transparent;
+  box-shadow: none;
 }
 .vgmf-founder-layout .vgmf-message-copy-rest {
+  display: block;
   width: 100%;
+  margin: 0;
+  padding: 0;
 }
 .vgmf-founder-layout .vgmf-message-signoff {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
   width: min(300px, 100%);
   margin: 22px 0 0 auto;
-  align-items: stretch;
   gap: 2px;
+  text-align: right;
 }
 .vgmf-founder-layout .vgmf-message-signature {
+  display: block;
   width: 100%;
   margin: 0 0 3px;
   padding-top: 8px;
   border-top: 1px solid #d8bd7c;
   color: #fff;
   font-size: 16px;
+  font-weight: 800;
   line-height: 1.4;
   text-align: center;
 }
 .vgmf-founder-layout .vgmf-message-role,
 .vgmf-founder-layout .vgmf-message-organisation {
+  display: block;
   width: 100%;
   color: #e8d5a7;
   font-size: 12px;
   line-height: 1.55;
   text-align: center;
 }
-@media (max-width: 900px) {
-  .vgmf-founder-layout {
-    grid-template-columns: minmax(250px, .82fr) minmax(0, 1.18fr);
-    column-gap: 14px;
-  }
+
+/* Tablet and mobile: retain the approved profile-left/message-right text flow. */
+@media (max-width: 1024px) {
   .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-columns: 1fr;
-    gap: 13px;
-    padding: 18px;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: min(100%, 170px);
-    margin: 0 auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    text-align: center;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after {
-    margin-left: auto;
-    margin-right: auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
-    text-align: left;
-  }
-}
-@media (max-width: 680px) {
-  .vgmf-founder-layout {
+    width: 39%;
+    max-width: 360px;
+    margin: 0 14px 10px 0;
+    padding: 10px;
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 0;
-    margin-bottom: 48px;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-column: 1;
-    grid-row: 1;
-    grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
-    padding: 18px;
-    border-radius: 18px 18px 0 0;
+    gap: 9px;
+    border-right: 1px solid rgba(185, 154, 82, .45);
+    overflow: visible;
   }
   .vgmf-founder-layout .vgmf-founder-image-wrap {
     width: 100%;
-    margin: 0;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 10px;
+  }
+  .vgmf-founder-layout .vgmf-founder-image {
+    object-position: center 24%;
   }
   .vgmf-founder-layout .vgmf-founder-bio {
-    text-align: left;
+    width: 100%;
+    max-width: 100%;
   }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after {
-    margin-left: 0;
-    margin-right: 0;
+  .vgmf-founder-layout .vgmf-founder-bio h3 {
+    margin: 2px 0 8px;
+    font-size: clamp(12px, 2vw, 17px);
+    line-height: 1.25;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
-  .vgmf-founder-layout .vgmf-founder-message {
-    grid-column: 1;
-    grid-row: 2;
-    border-radius: 0;
-    padding: 24px 21px;
+  .vgmf-founder-layout .vgmf-founder-position {
+    margin-bottom: 8px;
+    font-size: clamp(10px, 1.5vw, 12px);
+  }
+  .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
+    font-size: clamp(10px, 1.45vw, 12px);
+    line-height: 1.55;
   }
   .vgmf-founder-layout .vgmf-message-heading {
-    text-align: left;
+    margin-bottom: 8px;
+    padding: 12px 14px 0;
   }
   .vgmf-founder-layout .vgmf-message-heading h3 {
-    text-align: left;
+    font-size: clamp(14px, 2.2vw, 19px);
+    line-height: 1.25;
+    white-space: normal;
+    text-wrap: balance;
   }
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    grid-column: 1;
-    grid-row: 3;
-    padding: 22px 21px 24px;
-    border-radius: 0 0 18px 18px;
-  }
-  .vgmf-founder-layout .vgmf-message-copy p,
-  .vgmf-founder-layout .vgmf-message-copy-rest p {
-    text-align: left;
-  }
-}
-@media (max-width: 420px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-columns: 1fr;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: min(100%, 210px);
-    margin: 0 auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    text-align: center;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after {
-    margin-left: auto;
-    margin-right: auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
-    text-align: left;
-  }
-}
-
-
-/* Founder message: remove internal divider and keep continuation seamless */
-.vgmf-founder-layout .vgmf-message-copy {
-  padding-top: 0;
-  border-top: 0 !important;
-}
-.vgmf-founder-layout > .vgmf-message-continuation {
-  padding-top: 0;
-  border-top: 0 !important;
-}
-@media (max-width: 680px) {
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    padding-top: 0;
-    border-top: 0 !important;
-  }
-}
-
-
-/* Founder message: true editorial text flow around the profile */
-.vgmf-founder-layout {
-  display: block !important;
-  width: min(100%, 1360px);
-  margin: 0 auto 58px;
-  overflow: visible !important;
-}
-.vgmf-founder-layout .vgmf-founder-top {
-  display: contents !important;
-}
-.vgmf-founder-layout .vgmf-founder-profile {
-  float: left;
-  display: grid;
-  width: 34%;
-  max-width: 430px;
-  height: auto;
-  margin: 0 26px 18px 0;
-  padding: 22px;
-  grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
-  align-items: start;
-  gap: 16px;
-  border: 1px solid #dce8df;
-  border-radius: 18px;
-  background: linear-gradient(145deg, #fff 0%, #f8fbf8 100%);
-  box-shadow: 0 10px 28px rgba(20,59,54,.08);
-  overflow: visible;
-}
-.vgmf-founder-layout .vgmf-founder-message {
-  display: block;
-  width: auto;
-  max-width: none;
-  min-width: 0;
-  height: auto;
-  margin: 0;
-  padding: 24px 30px 10px;
-  border: 1px solid rgba(185,154,82,.55);
-  border-radius: 18px 18px 0 0;
-  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
-  box-shadow: 0 12px 30px rgba(18,63,50,.10);
-}
-.vgmf-founder-layout .vgmf-message-heading {
-  margin: 0 0 12px;
-}
-.vgmf-founder-layout .vgmf-message-copy {
-  padding: 0;
-  border: 0 !important;
-}
-.vgmf-founder-layout .vgmf-message-copy p,
-.vgmf-founder-layout .vgmf-message-copy-rest p {
-  margin: 0 0 13px;
-  color: #f0f5f1;
-  font-size: 14px;
-  line-height: 1.78;
-  text-align: justify;
-  text-justify: inter-word;
-}
-.vgmf-founder-layout > .vgmf-message-continuation {
-  display: block;
-  width: 100%;
-  margin: 0;
-  padding: 8px 30px 26px;
-  border: 1px solid rgba(185,154,82,.55);
-  border-top: 0 !important;
-  border-radius: 0 0 18px 18px;
-  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
-  box-shadow: 0 12px 30px rgba(18,63,50,.10);
-}
-.vgmf-founder-layout .vgmf-message-copy-rest {
-  width: 100%;
-}
-.vgmf-founder-layout .vgmf-message-signoff {
-  width: min(300px, 100%);
-  margin: 22px 0 0 auto;
-  align-items: stretch;
-  gap: 2px;
-}
-.vgmf-founder-layout .vgmf-message-signature {
-  width: 100%;
-  margin: 0 0 3px;
-  padding-top: 8px;
-  border-top: 1px solid #d8bd7c;
-  color: #fff;
-  font-size: 16px;
-  line-height: 1.4;
-  text-align: center;
-}
-.vgmf-founder-layout .vgmf-message-role,
-.vgmf-founder-layout .vgmf-message-organisation {
-  width: 100%;
-  color: #e8d5a7;
-  font-size: 12px;
-  line-height: 1.55;
-  text-align: center;
-}
-@media (max-width: 900px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    width: 38%;
-    grid-template-columns: 1fr;
-    margin-right: 20px;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: min(100%, 170px);
-    margin: 0 auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    text-align: center;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after {
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-@media (max-width: 680px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    float: none;
-    width: 100%;
-    max-width: none;
-    margin: 0 0 0;
-    grid-template-columns: minmax(105px, .72fr) minmax(0, 1.28fr);
-    border-radius: 18px 18px 0 0;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: 100%;
-    margin: 0;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    text-align: left;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after {
-    margin-left: 0;
-    margin-right: 0;
-  }
-  .vgmf-founder-layout .vgmf-founder-message {
-    padding: 22px 21px 8px;
-    border-radius: 0;
-    border-top: 0;
-    box-shadow: none;
-  }
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    padding: 8px 21px 24px;
-    border-radius: 0 0 18px 18px;
-    box-shadow: none;
+  .vgmf-founder-layout .vgmf-message-copy {
+    padding: 0 14px;
   }
   .vgmf-founder-layout .vgmf-message-copy p,
   .vgmf-founder-layout .vgmf-message-copy-rest p {
-    text-align: left;
-  }
-}
-@media (max-width: 460px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-columns: 1fr;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: min(100%, 210px);
-    margin: 0 auto;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    text-align: center;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3::after {
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-
-/* Founder message: remove the horizontal seam below the opening paragraph. */
-.vgmf-founder-layout .vgmf-founder-message {
-  border-bottom: 0 !important;
-}
-
-
-/* Founder section: one unified outer frame with distinct profile/message surfaces */
-.vgmf-founder-layout {
-  display: flow-root !important;
-  width: min(100%, 1360px);
-  border: 1px solid rgba(185,154,82,.72);
-  border-radius: 20px;
-  overflow: hidden !important;
-  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
-  box-shadow: 0 16px 40px rgba(18,63,50,.14);
-}
-.vgmf-founder-layout .vgmf-founder-profile {
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-  background: linear-gradient(145deg, #ffffff 0%, #f3f8f3 100%);
-}
-.vgmf-founder-layout .vgmf-founder-message {
-  border: 0 !important;
-  border-radius: 0;
-  box-shadow: none;
-  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
-}
-.vgmf-founder-layout > .vgmf-message-continuation {
-  clear: both;
-  border: 0 !important;
-  border-radius: 0;
-  box-shadow: none;
-  background: linear-gradient(128deg, #174a3a 0%, #1b5a44 52%, #123f32 100%);
-}
-@media (max-width: 680px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    border-bottom: 1px solid rgba(185,154,82,.45);
-    border-radius: 0;
-  }
-  .vgmf-founder-layout .vgmf-founder-message,
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    border-radius: 0;
-  }
-}
-
-
-/* Founder section refinement: a single uninterrupted message colour and hierarchy */
-.vgmf-founder-layout {
-  background: #174a3a !important;
-}
-.vgmf-founder-layout .vgmf-founder-message,
-.vgmf-founder-layout > .vgmf-message-continuation {
-  background: transparent !important;
-}
-.vgmf-founder-layout .vgmf-founder-message::after {
-  content: none !important;
-}
-.vgmf-founder-layout .vgmf-message-heading h3 {
-  display: none !important;
-}
-.vgmf-founder-layout .vgmf-message-heading {
-  margin-bottom: 16px !important;
-}
-.vgmf-founder-layout .vgmf-message-copy,
-.vgmf-founder-layout .vgmf-message-copy-rest {
-  background: transparent !important;
-}
-
-
-/* Founder message: precise two-column opening and seamless full-width continuation */
-.vgmf-founder-layout {
-  display: grid !important;
-  grid-template-columns: minmax(280px, .82fr) minmax(0, 1.18fr) !important;
-  grid-template-rows: auto auto !important;
-  column-gap: 0 !important;
-  row-gap: 0 !important;
-  align-items: stretch !important;
-  overflow: hidden !important;
-  background: #174a3a !important;
-}
-.vgmf-founder-layout .vgmf-founder-top {
-  display: contents !important;
-}
-.vgmf-founder-layout .vgmf-founder-profile {
-  float: none !important;
-  grid-column: 1 !important;
-  grid-row: 1 !important;
-  width: 100% !important;
-  max-width: none !important;
-  height: 100% !important;
-  margin: 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background: linear-gradient(145deg, #ffffff 0%, #f3f8f3 100%) !important;
-}
-.vgmf-founder-layout .vgmf-founder-message {
-  grid-column: 2 !important;
-  grid-row: 1 !important;
-  width: 100% !important;
-  height: 100% !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: clamp(22px, 2.5vw, 34px) clamp(22px, 2.5vw, 34px) 0 !important;
-  border: 0 !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  background: transparent !important;
-}
-.vgmf-founder-layout .vgmf-message-heading {
-  margin: 0 0 10px !important;
-}
-.vgmf-founder-layout .vgmf-message-heading h3 {
-  display: none !important;
-}
-.vgmf-founder-layout .vgmf-message-copy {
-  padding: 0 !important;
-  border: 0 !important;
-}
-.vgmf-founder-layout .vgmf-message-copy p:last-child {
-  margin-bottom: 0 !important;
-}
-.vgmf-founder-layout > .vgmf-message-continuation {
-  grid-column: 1 / -1 !important;
-  grid-row: 2 !important;
-  clear: none !important;
-  width: 100% !important;
-  margin: 0 !important;
-  padding: 0 clamp(22px, 3vw, 40px) 28px !important;
-  border: 0 !important;
-  border-radius: 0 0 18px 18px !important;
-  box-shadow: none !important;
-  background: transparent !important;
-}
-.vgmf-founder-layout .vgmf-message-copy-rest {
-  width: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-.vgmf-founder-layout .vgmf-message-copy p,
-.vgmf-founder-layout .vgmf-message-copy-rest p {
-  color: #f0f5f1 !important;
-  font-size: 14px;
-  line-height: 1.78;
-  text-align: justify;
-  text-justify: inter-word;
-}
-@media (max-width: 680px) {
-  .vgmf-founder-layout {
-    grid-template-columns: minmax(0, 1fr) !important;
-    grid-template-rows: auto auto auto !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-column: 1 !important;
-    grid-row: 1 !important;
-    height: auto !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-message {
-    grid-column: 1 !important;
-    grid-row: 2 !important;
-    padding: 22px 21px 0 !important;
+    font-size: clamp(10px, 1.5vw, 12px);
+    line-height: 1.55;
+    text-align: justify;
+    overflow-wrap: break-word;
   }
   .vgmf-founder-layout > .vgmf-message-continuation {
-    grid-column: 1 !important;
-    grid-row: 3 !important;
-    padding: 0 21px 24px !important;
+    width: auto;
+    padding: 0 14px 20px;
   }
-  .vgmf-founder-layout .vgmf-message-copy p,
-  .vgmf-founder-layout .vgmf-message-copy-rest p {
-    text-align: left;
-  }
-}
-
-
-/* Founder message: continuation follows the opening paragraph, not profile height */
-.vgmf-founder-layout{display:flow-root!important;position:relative;background:#174a3a!important;overflow:hidden!important}
-.vgmf-founder-layout .vgmf-founder-top{display:contents!important}
-.vgmf-founder-layout .vgmf-founder-profile{float:left!important;display:grid!important;grid-column:auto!important;grid-row:auto!important;width:34%!important;max-width:430px!important;height:auto!important;margin:0 26px 18px 0!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:linear-gradient(145deg,#fff 0%,#f3f8f3 100%)!important}
-.vgmf-founder-layout .vgmf-founder-message{display:contents!important;grid-column:auto!important;grid-row:auto!important}
-.vgmf-founder-layout .vgmf-message-heading{display:block!important;margin:0 0 10px!important;padding:24px 30px 0!important}
-.vgmf-founder-layout .vgmf-message-heading h3{display:none!important}
-.vgmf-founder-layout .vgmf-message-copy{display:block!important;margin:0!important;padding:0 30px!important;border:0!important}
-.vgmf-founder-layout .vgmf-message-copy p:last-child{margin-bottom:0!important}
-.vgmf-founder-layout>.vgmf-message-continuation{display:block!important;clear:none!important;grid-column:auto!important;grid-row:auto!important;width:100%!important;margin:0!important;padding:0 30px 28px!important;border:0!important;border-radius:0 0 18px 18px!important;box-shadow:none!important;background:transparent!important}
-.vgmf-founder-layout .vgmf-message-copy-rest{margin:0!important;padding:0!important}
-.vgmf-founder-layout .vgmf-message-copy p,.vgmf-founder-layout .vgmf-message-copy-rest p{color:#f0f5f1!important;font-size:14px;line-height:1.78;text-align:justify;text-justify:inter-word}
-@media(max-width:680px){.vgmf-founder-layout .vgmf-founder-profile{float:none!important;width:100%!important;max-width:none!important;margin:0!important;border-bottom:1px solid rgba(185,154,82,.45)!important}.vgmf-founder-layout .vgmf-message-heading{padding:22px 21px 0!important}.vgmf-founder-layout .vgmf-message-copy{padding:0 21px!important}.vgmf-founder-layout>.vgmf-message-continuation{padding:0 21px 24px!important}.vgmf-founder-layout .vgmf-message-copy p,.vgmf-founder-layout .vgmf-message-copy-rest p{text-align:left}}
-
-
-/* Founder profile: wider desktop card and single-line founder name */
-.vgmf-founder-layout .vgmf-founder-profile{
-  width:45%!important;
-  max-width:560px!important;
-  grid-template-columns:minmax(145px,.72fr) minmax(0,1.28fr)!important;
-  gap:20px!important;
-}
-.vgmf-founder-layout .vgmf-founder-bio h3{
-  white-space:nowrap!important;
-  font-size:clamp(18px,1.8vw,26px)!important;
-  letter-spacing:-.35px;
-}
-@media(max-width:680px){
-  .vgmf-founder-layout .vgmf-founder-profile{
-    width:100%!important;
-    max-width:none!important;
-    grid-template-columns:minmax(105px,.72fr) minmax(0,1.28fr)!important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3{
-    white-space:normal!important;
-    font-size:clamp(20px,5vw,27px)!important;
-  }
-}
-
-
-/* Restore the Founder Message statement beneath its section label */
-.vgmf-founder-layout .vgmf-message-heading h3{
-  display:block!important;
-  max-width:760px!important;
-  margin:10px 0 0!important;
-  color:#fff!important;
-  font-size:clamp(21px,2vw,28px)!important;
-  font-weight:700!important;
-  line-height:1.3!important;
-  text-wrap:balance;
-}
-@media(max-width:680px){
-  .vgmf-founder-layout .vgmf-message-heading h3{
-    font-size:clamp(20px,5vw,24px)!important;
-    line-height:1.32!important;
-  }
-}
-
-
-/* Founder Message statement: single line on desktop, responsive on mobile */
-.vgmf-founder-layout .vgmf-message-heading h3{
-  max-width:none!important;
-  width:100%!important;
-  white-space:nowrap!important;
-  text-wrap:nowrap!important;
-  font-size:clamp(17px,1.65vw,25px)!important;
-}
-@media(max-width:760px){
-  .vgmf-founder-layout .vgmf-message-heading h3{
-    white-space:normal!important;
-    text-wrap:balance!important;
-    font-size:clamp(19px,4.8vw,24px)!important;
-  }
-}
-
-
-/* Mobile Founder section: keep profile and message in separate stacked blocks */
-@media(max-width:680px){
-  .vgmf-founder-layout .vgmf-founder-profile{
-    float:none!important;
-    display:grid!important;
-    position:relative!important;
-    width:100%!important;
-    max-width:none!important;
-    margin:0!important;
-    clear:both!important;
-    box-sizing:border-box!important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3{
-    white-space:normal!important;
-    overflow-wrap:anywhere!important;
-    word-break:normal!important;
-  }
-  .vgmf-founder-layout .vgmf-founder-message{
-    display:block!important;
-    position:relative!important;
-    clear:both!important;
-    width:100%!important;
-    min-width:0!important;
-    margin:0!important;
-    padding:0!important;
-    box-sizing:border-box!important;
-  }
-  .vgmf-founder-layout .vgmf-message-heading h3{
-    white-space:normal!important;
-    overflow-wrap:normal!important;
-    text-wrap:balance!important;
-  }
-}
-
-
-/* Final mobile layout correction: stack Founder profile and message in normal flow */
-@media (max-width: 680px) {
-  .vgmf-founder-layout .vgmf-founder-top {
-    display: block !important;
-    width: 100% !important;
-    position: relative !important;
-    overflow: visible !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    display: grid !important;
-    float: none !important;
-    position: relative !important;
-    clear: both !important;
-    width: 100% !important;
-    max-width: none !important;
-    grid-template-columns: minmax(92px, .68fr) minmax(0, 1.32fr) !important;
-    gap: 14px !important;
-    margin: 0 !important;
-    box-sizing: border-box !important;
-    overflow: visible !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    min-width: 0 !important;
-    width: auto !important;
-    overflow: visible !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3 {
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
-    word-break: normal !important;
-    font-size: clamp(17px, 4.5vw, 21px) !important;
-    line-height: 1.25 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-message {
-    display: block !important;
-    position: relative !important;
-    clear: both !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    box-sizing: border-box !important;
-  }
-}
-
-
-/* Mobile Founder profile: prevent name clipping and overlap */
-@media (max-width: 680px) {
-  .vgmf-founder-layout .vgmf-founder-top {
-    display: block !important;
-    width: 100% !important;
-    position: relative !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    display: grid !important;
-    grid-template-columns: 82px minmax(0, 1fr) !important;
-    align-items: start !important;
-    gap: 14px !important;
-    float: none !important;
-    clear: both !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    height: auto !important;
-    margin: 0 !important;
-    padding: 16px !important;
-    box-sizing: border-box !important;
-    overflow: visible !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    width: 82px !important;
-    max-width: 82px !important;
-    min-width: 0 !important;
-    margin: 0 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    min-width: 0 !important;
-    max-width: 100% !important;
-    width: auto !important;
-    overflow: visible !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3 {
-    display: block !important;
-    max-width: 100% !important;
-    margin: 0 0 8px !important;
-    font-size: 16px !important;
-    line-height: 1.25 !important;
-    letter-spacing: -0.2px !important;
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
-    word-break: normal !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-message {
-    display: block !important;
-    clear: both !important;
-    position: relative !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    box-sizing: border-box !important;
-  }
-}
-
-
-/* Contact information: compact, balanced premium layout */
-.contact-section{
-  gap:clamp(28px,5vw,64px)!important;
-  align-items:center!important;
-}
-.contact-details{
-  padding:20px 26px!important;
-  border-radius:16px!important;
-}
-.contact-details p{
-  padding:10px 0!important;
-  line-height:1.6!important;
-  font-size:13px!important;
-}
-.contact-details strong{
-  margin-bottom:3px!important;
-  font-size:10px!important;
-}
-.contact-details .contact-action{
-  margin-top:4px!important;
-  padding:5px 9px!important;
-}
-@media(max-width:760px){
-  .contact-section{gap:18px!important}
-  .contact-details{padding:16px 19px!important}
-  .contact-details p{padding:9px 0!important;line-height:1.55!important}
-}
-
-
-/* Contact card: compact editorial grid for a cleaner professional finish */
-.contact-details{
-  display:grid!important;
-  grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  column-gap:26px!important;
-  row-gap:0!important;
-  padding:17px 23px!important;
-}
-.contact-details p{
-  min-width:0!important;
-  padding:8px 0!important;
-  line-height:1.5!important;
-}
-.contact-details p:nth-child(2){
-  grid-column:1 / -1!important;
-  border-bottom:1px solid #edf1ed!important;
-}
-.contact-details p:nth-child(3),
-.contact-details p:nth-child(4){
-  border-bottom:0!important;
-  padding-bottom:3px!important;
-}
-.contact-details p:nth-child(4){padding-left:14px!important;border-left:1px solid #edf1ed!important}
-.contact-details strong{margin-bottom:2px!important}
-.contact-details .contact-action{padding:4px 8px!important;font-size:10px!important}
-@media(max-width:760px){
-  .contact-details{
-    grid-template-columns:1fr!important;
-    padding:13px 17px!important;
-    row-gap:0!important;
-  }
-  .contact-details p:nth-child(2){grid-column:auto!important}
-  .contact-details p:nth-child(3),
-  .contact-details p:nth-child(4){
-    border-bottom:1px solid #edf1ed!important;
-    padding:8px 0!important;
-  }
-  .contact-details p:nth-child(4){padding-left:0!important;border-left:0!important;border-bottom:0!important}
-}
-
-
-/* Compact footer brand lockup: emblem beside the organisation name */
-.footer{
-  padding:20px 7%!important;
-  grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) auto!important;
-  gap:clamp(18px,2.5vw,32px)!important;
-}
-.footer-brand-lockup{
-  display:flex;
-  align-items:center;
-  gap:15px;
-  min-width:0;
-}
-.footer-logo{
-  flex:0 0 58px;
-  width:58px!important;
-  height:58px!important;
-  object-fit:contain;
-  object-position:center;
-  margin:0!important;
-}
-.footer-brand-copy{min-width:0}
-.footer-brand-copy strong{
-  display:block;
-  font-size:14px;
-  line-height:1.4;
-  letter-spacing:.1px;
-}
-.footer-brand-copy p{
-  max-width:330px;
-  margin:4px 0 0!important;
-  color:#a9bdb2;
-  font-size:11px!important;
-  line-height:1.5!important;
-}
-.footer-links{gap:9px 16px!important}
-.footer-links a{font-size:11px!important}
-.footer>small{
-  max-width:220px;
-  text-align:right;
-  line-height:1.6;
-}
-@media(max-width:900px){
-  .footer{
-    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
-    row-gap:18px!important;
-  }
-  .footer-brand{grid-column:1 / -1}
-  .footer>small{text-align:left;justify-self:end}
-}
-@media(max-width:760px){
-  .footer{
-    grid-template-columns:1fr!important;
-    padding:20px 7%!important;
-    gap:15px!important;
-  }
-  .footer-brand{grid-column:auto}
-  .footer-brand-lockup{gap:12px}
-  .footer-logo{flex-basis:52px;width:52px!important;height:52px!important}
-  .footer-brand-copy strong{font-size:13px}
-  .footer-brand-copy p{font-size:11px!important}
-  .footer>small{max-width:none;text-align:left;justify-self:start}
-  .footer-links{gap:9px 15px!important}
-}
-
-
-/* Keep the footer tagline on one line on desktop */
-.footer-brand-copy p{
-  max-width:none!important;
-  white-space:nowrap!important;
-}
-@media(max-width:760px){
-  .footer-brand-copy p{white-space:normal!important}
-}
-
-
-/* Tablet and mobile-desktop viewport safeguards: prevent footer and founder collisions */
-@media (max-width: 1024px) {
-  .vgmf-founder-layout {
-    display: block !important;
-    overflow: hidden !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-top {
-    display: block !important;
-    width: 100% !important;
-    position: relative !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    float: none !important;
-    display: grid !important;
-    grid-template-columns: minmax(105px, 0.34fr) minmax(0, 1fr) !important;
-    width: 100% !important;
-    max-width: none !important;
-    min-width: 0 !important;
-    height: auto !important;
-    margin: 0 0 18px !important;
-    box-sizing: border-box !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio,
-  .vgmf-founder-layout .vgmf-founder-message {
-    min-width: 0 !important;
-    max-width: 100% !important;
-    width: 100% !important;
-    position: relative !important;
-    display: block !important;
-    clear: both !important;
-    box-sizing: border-box !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3 {
-    white-space: normal !important;
-    overflow-wrap: anywhere !important;
-  }
-  .vgmf-founder-layout .vgmf-message-heading h3 {
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
-    text-wrap: balance !important;
-  }
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    clear: both !important;
-    width: 100% !important;
-    box-sizing: border-box !important;
+  .vgmf-founder-layout .vgmf-message-signoff {
+    margin-top: 18px;
   }
 
   .footer {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    align-items: start !important;
-    gap: 14px !important;
-    padding: 20px 6% !important;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 14px;
+    padding: 20px 6%;
   }
   .footer-brand {
-    grid-column: auto !important;
-    min-width: 0 !important;
+    grid-column: auto;
+    min-width: 0;
   }
   .footer-brand-lockup {
-    align-items: center !important;
-    max-width: 100% !important;
+    align-items: center;
+    max-width: 100%;
   }
   .footer-brand-copy {
-    min-width: 0 !important;
-    max-width: 100% !important;
+    min-width: 0;
+    max-width: 100%;
   }
-  .footer-brand-copy strong {
-    overflow-wrap: anywhere !important;
+  .footer-brand-copy strong,
+  .footer-brand-copy p {
+    overflow-wrap: anywhere;
   }
   .footer-brand-copy p {
-    max-width: none !important;
-    white-space: normal !important;
-    overflow-wrap: anywhere !important;
+    max-width: none;
+    white-space: normal;
   }
   .footer-links {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    justify-content: flex-start !important;
-    min-width: 0 !important;
-    gap: 9px 16px !important;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    min-width: 0;
+    gap: 9px 16px;
   }
   .footer > small {
-    display: block !important;
-    max-width: none !important;
-    width: 100% !important;
-    text-align: left !important;
-    justify-self: start !important;
-    overflow-wrap: anywhere !important;
+    display: block;
+    width: 100%;
+    max-width: none;
+    text-align: left;
+    justify-self: start;
+    overflow-wrap: anywhere;
   }
-}
-
-
-/* Keep the Foundation name in the main header on one line at every viewport */
-.site-header .brand {
-  max-width: 390px !important;
-  min-width: 0 !important;
-}
-.site-header .brand > span {
-  min-width: 0 !important;
-  flex: 0 1 auto !important;
-}
-.site-header .brand strong {
-  white-space: nowrap !important;
-  word-break: keep-all !important;
-  overflow-wrap: normal !important;
-  font-size: clamp(10px, 1vw, 13px) !important;
-  letter-spacing: -0.2px !important;
 }
 @media (max-width: 760px) {
-  .site-header .brand {
-    max-width: calc(100% - 58px) !important;
-    gap: 8px !important;
-  }
-  .site-header .brand-logo {
-    width: 42px !important;
-    height: 42px !important;
-  }
-  .site-header .brand strong {
-    font-size: clamp(9px, 2.65vw, 11px) !important;
-    line-height: 1.15 !important;
-  }
-  .site-header .brand small {
-    font-size: 9px !important;
-  }
-}
-
-
-/* Mobile/tablet Founder layout: profile left, message right; continuation full width */
-@media (max-width: 1024px) {
-  .vgmf-founder-layout { display: flow-root !important; overflow: hidden !important; }
-  .vgmf-founder-layout .vgmf-founder-top {
-    display: grid !important;
-    grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr) !important;
-    align-items: start !important; gap: 0 !important; width: 100% !important;
-  }
   .vgmf-founder-layout .vgmf-founder-profile {
-    float: none !important; display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important; align-content: start !important;
-    gap: 10px !important; width: 100% !important; max-width: none !important;
-    min-width: 0 !important; height: auto !important; margin: 0 !important;
-    padding: 14px !important; border: 0 !important;
-    border-right: 1px solid rgba(185,154,82,.45) !important;
-    box-sizing: border-box !important; overflow: hidden !important;
+    width: 39%;
+    padding: 10px;
   }
-  .vgmf-founder-layout .vgmf-founder-image-wrap { width: 100% !important; max-width: 100% !important; min-width: 0 !important; margin: 0 !important; }
-  .vgmf-founder-layout .vgmf-founder-image { display: block !important; width: 100% !important; height: auto !important; max-height: 190px !important; object-fit: cover !important; }
-  .vgmf-founder-layout .vgmf-founder-bio { width: 100% !important; max-width: 100% !important; min-width: 0 !important; overflow-wrap: anywhere !important; }
-  .vgmf-founder-layout .vgmf-founder-bio h3 { font-size: clamp(13px, 2.1vw, 18px) !important; line-height: 1.22 !important; white-space: normal !important; overflow-wrap: anywhere !important; }
-  .vgmf-founder-layout .vgmf-founder-message {
-    display: block !important; float: none !important; clear: none !important;
-    position: relative !important; width: 100% !important; max-width: 100% !important;
-    min-width: 0 !important; margin: 0 !important; padding: 0 14px 12px !important;
-    box-sizing: border-box !important;
+  .footer {
+    padding: 20px 7%;
+    gap: 15px;
   }
-  .vgmf-founder-layout .vgmf-message-heading { padding: 14px 0 0 !important; margin: 0 0 8px !important; }
-  .vgmf-founder-layout .vgmf-message-heading h3 { white-space: normal !important; overflow-wrap: break-word !important; text-wrap: balance !important; font-size: clamp(14px, 2.2vw, 19px) !important; line-height: 1.25 !important; }
-  .vgmf-founder-layout .vgmf-message-copy { padding: 0 !important; margin: 0 !important; }
-  .vgmf-founder-layout .vgmf-message-copy p { font-size: clamp(10px, 1.65vw, 12px) !important; line-height: 1.55 !important; text-align: left !important; overflow-wrap: anywhere !important; }
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    display: block !important; clear: both !important; width: 100% !important;
-    margin: 0 !important; padding: 12px 18px 22px !important;
-    box-sizing: border-box !important; border-top: 1px solid rgba(185,154,82,.38) !important;
+  .footer-brand-lockup {
+    gap: 12px;
   }
-  .vgmf-founder-layout .vgmf-message-copy-rest p { font-size: clamp(11px, 1.8vw, 13px) !important; line-height: 1.65 !important; text-align: left !important; }
-}
-@media (max-width: 420px) {
-  .vgmf-founder-layout .vgmf-founder-top { grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr) !important; }
-  .vgmf-founder-layout .vgmf-founder-profile { padding: 10px !important; gap: 8px !important; }
-  .vgmf-founder-layout .vgmf-founder-message { padding: 0 10px 10px !important; }
-  .vgmf-founder-layout .vgmf-message-heading { padding-top: 12px !important; }
-}
-
-
-/* Final responsive refinement: compact founder profile and proportionate brand marks */
-@media (max-width: 1024px) {
-  .vgmf-founder-layout .vgmf-founder-top {
-    grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr) !important;
-    align-items: start !important;
+  .footer-brand-copy strong {
+    font-size: 13px;
   }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    align-self: start !important;
-    align-content: start !important;
-    grid-auto-rows: min-content !important;
-    height: fit-content !important;
-    min-height: 0 !important;
-    padding: 12px !important;
-    gap: 12px !important;
-    overflow: visible !important;
+  .footer-brand-copy p {
+    font-size: 11px;
   }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    display: block !important;
-    width: 100% !important;
-    max-width: none !important;
-    height: auto !important;
-    aspect-ratio: 4 / 3 !important;
-    margin: 0 !important;
-    overflow: hidden !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-image {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center 24% !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    align-self: start !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3 {
-    margin: 2px 0 8px !important;
-    font-size: clamp(13px, 2.1vw, 18px) !important;
-    line-height: 1.28 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-position {
-    margin: 0 0 8px !important;
-    font-size: clamp(10px, 1.5vw, 12px) !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio > p:last-child {
-    margin: 0 !important;
-    font-size: clamp(10px, 1.45vw, 12px) !important;
-    line-height: 1.55 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-message {
-    align-self: start !important;
-    padding: 0 14px 12px !important;
-  }
-  .vgmf-founder-layout .vgmf-message-heading {
-    padding-top: 14px !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy p {
-    font-size: clamp(10px, 1.5vw, 12px) !important;
-    line-height: 1.55 !important;
-  }
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    border-top: 1px solid rgba(185,154,82,.38) !important;
-    padding: 14px 18px 22px !important;
-  }
-}
-@media (max-width: 420px) {
-  .vgmf-founder-layout .vgmf-founder-top {
-    grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr) !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    padding: 9px !important;
-    gap: 9px !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-message {
-    padding-left: 10px !important;
-    padding-right: 10px !important;
-  }
-}
-
-/* Increase header and footer logo presence without distorting the emblem */
-.site-header .brand-logo {
-  width: 66px !important;
-  height: 66px !important;
-}
-.footer-logo {
-  flex: 0 0 76px !important;
-  width: 76px !important;
-  height: 76px !important;
-}
-@media (max-width: 760px) {
-  .site-header .brand-logo {
-    width: 54px !important;
-    height: 54px !important;
-  }
-  .footer-logo {
-    flex-basis: 68px !important;
-    width: 68px !important;
-    height: 68px !important;
-  }
-}
-
-
-/* Mobile Founder message typography: preserve laptop-style justified paragraph flow */
-@media (max-width: 1024px) {
-  .vgmf-founder-layout .vgmf-message-copy,
-  .vgmf-founder-layout .vgmf-message-copy-rest {
-    display: block !important;
-    width: 100% !important;
-    min-width: 0 !important;
-    text-align: left !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy p,
-  .vgmf-founder-layout .vgmf-message-copy-rest p {
-    display: block !important;
-    width: 100% !important;
-    margin: 0 0 12px !important;
-    text-align: justify !important;
-    text-align-last: auto !important;
-    text-justify: inter-word !important;
-    word-break: normal !important;
-    overflow-wrap: break-word !important;
-    hyphens: none !important;
-    line-height: 1.65 !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy p:last-child,
-  .vgmf-founder-layout .vgmf-message-copy-rest p:last-child {
-    margin-bottom: 0 !important;
-  }
-}
-
-
-/* Remove the inherited stretched row that leaves a blank block under founder photo */
-@media (max-width: 1024px) {
-  .vgmf-founder-layout .vgmf-founder-profile {
-    grid-template-rows: min-content min-content !important;
-    grid-auto-rows: min-content !important;
-    grid-auto-flow: row !important;
-    align-content: start !important;
-    justify-content: start !important;
-    place-content: start !important;
-    height: auto !important;
-    min-height: 0 !important;
-    row-gap: 10px !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    align-self: start !important;
-    aspect-ratio: 4 / 3 !important;
-    height: auto !important;
-    min-height: 0 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    align-self: start !important;
-    grid-row: auto !important;
-    height: auto !important;
-    min-height: 0 !important;
-  }
-}
-
-
-/* Match the proven desktop text-flow on mobile: continuation follows paragraph without a column-height gap */
-@media (max-width: 1024px) {
-  .vgmf-founder-layout {
-    display: flow-root !important;
-    overflow: hidden !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-top,
-  .vgmf-founder-layout .vgmf-founder-message {
-    display: contents !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-profile {
-    float: left !important;
-    display: grid !important;
-    grid-template-columns: minmax(0, 1fr) !important;
-    align-content: start !important;
-    width: 39% !important;
-    max-width: 360px !important;
-    min-width: 0 !important;
-    height: auto !important;
-    min-height: 0 !important;
-    margin: 0 14px 10px 0 !important;
-    padding: 10px !important;
-    gap: 9px !important;
-    border: 0 !important;
-    border-right: 1px solid rgba(185,154,82,.45) !important;
-    box-sizing: border-box !important;
-    overflow: visible !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-image-wrap {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    aspect-ratio: 4 / 3 !important;
-    margin: 0 !important;
-    overflow: hidden !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-image {
-    display: block !important;
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important;
-    object-position: center 24% !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    height: auto !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-  .vgmf-founder-layout .vgmf-founder-bio h3 {
-    white-space: normal !important;
-    overflow-wrap: anywhere !important;
-    font-size: clamp(12px, 2vw, 17px) !important;
-    line-height: 1.25 !important;
-  }
-  .vgmf-founder-layout .vgmf-message-heading {
-    display: block !important;
-    padding: 12px 14px 0 !important;
-    margin: 0 0 8px !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy {
-    display: block !important;
-    padding: 0 14px !important;
-    margin: 0 !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy p {
-    margin: 0 0 10px !important;
-    font-size: clamp(10px, 1.5vw, 12px) !important;
-    line-height: 1.55 !important;
-    text-align: justify !important;
-  }
-  .vgmf-founder-layout > .vgmf-message-continuation {
-    display: block !important;
-    clear: none !important;
-    width: auto !important;
-    margin: 0 !important;
-    padding: 0 14px 20px !important;
-    border: 0 !important;
-    box-sizing: border-box !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy-rest {
-    display: block !important;
-    margin: 0 !important;
-    padding: 0 !important;
-  }
-  .vgmf-founder-layout .vgmf-message-copy-rest p {
-    margin: 0 0 10px !important;
-    font-size: clamp(10px, 1.5vw, 12px) !important;
-    line-height: 1.6 !important;
-    text-align: justify !important;
+  .footer-links {
+    gap: 9px 15px;
   }
 }
 @media (max-width: 420px) {
   .vgmf-founder-layout .vgmf-founder-profile {
-    width: 40% !important;
-    margin-right: 10px !important;
-    padding: 8px !important;
+    width: 40%;
+    margin-right: 10px;
+    padding: 8px;
   }
   .vgmf-founder-layout .vgmf-message-heading,
   .vgmf-founder-layout .vgmf-message-copy,
   .vgmf-founder-layout > .vgmf-message-continuation {
-    padding-left: 10px !important;
-    padding-right: 10px !important;
+    padding-left: 10px;
+    padding-right: 10px;
   }
 }
 
-
-/* English mobile typography refinement: natural wrapping, no stretched word spacing */
+/* English mobile typography: natural wrapping without stretched word spacing. */
 @media (max-width: 760px) {
   html[lang="en"] .vgmf-founder-layout .vgmf-founder-bio h3 {
-    font-size: clamp(13px, 3.5vw, 17px) !important;
-    line-height: 1.25 !important;
-    letter-spacing: -0.25px !important;
-    overflow-wrap: anywhere !important;
+    font-size: clamp(13px, 3.5vw, 17px);
+    line-height: 1.25;
+    letter-spacing: -.25px;
+    overflow-wrap: anywhere;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-founder-bio > p {
-    font-size: clamp(10px, 2.55vw, 12px) !important;
-    line-height: 1.5 !important;
-    text-align: left !important;
-    overflow-wrap: break-word !important;
+    font-size: clamp(10px, 2.55vw, 12px);
+    line-height: 1.5;
+    text-align: left;
+    overflow-wrap: break-word;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-message-heading {
-    padding-top: 12px !important;
+    padding-top: 12px;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-message-heading .vgmf-kicker {
-    font-size: clamp(8px, 2vw, 10px) !important;
-    letter-spacing: .7px !important;
-    line-height: 1.35 !important;
+    font-size: clamp(8px, 2vw, 10px);
+    letter-spacing: .7px;
+    line-height: 1.35;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-message-heading h3 {
-    font-size: clamp(13px, 3.3vw, 17px) !important;
-    line-height: 1.28 !important;
-    letter-spacing: -.2px !important;
-    text-align: left !important;
-    text-wrap: pretty !important;
+    font-size: clamp(13px, 3.3vw, 17px);
+    line-height: 1.28;
+    letter-spacing: -.2px;
+    text-align: left;
+    text-wrap: pretty;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-message-copy p,
   html[lang="en"] .vgmf-founder-layout .vgmf-message-copy-rest p {
-    width: auto !important;
-    max-width: 100% !important;
-    font-size: clamp(10px, 2.45vw, 12px) !important;
-    line-height: 1.55 !important;
-    text-align: left !important;
-    text-align-last: auto !important;
-    text-justify: auto !important;
-    word-spacing: normal !important;
-    letter-spacing: normal !important;
-    word-break: normal !important;
-    overflow-wrap: break-word !important;
-    hyphens: auto !important;
+    width: auto;
+    max-width: 100%;
+    font-size: clamp(10px, 2.45vw, 12px);
+    line-height: 1.55;
+    text-align: left;
+    text-align-last: auto;
+    text-justify: auto;
+    word-spacing: normal;
+    letter-spacing: normal;
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: auto;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-message-copy p {
-    margin-bottom: 10px !important;
+    margin-bottom: 10px;
   }
   html[lang="en"] .vgmf-founder-layout .vgmf-message-copy-rest p {
-    margin-bottom: 11px !important;
+    margin-bottom: 11px;
   }
 }
 
+/* Contact information: compact two-column card, stacked on small screens. */
+.contact-section {
+  gap: clamp(28px, 5vw, 64px);
+  align-items: center;
+}
+.contact-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 26px;
+  row-gap: 0;
+  padding: 17px 23px;
+  border-radius: 16px;
+}
+.contact-details p {
+  min-width: 0;
+  padding: 8px 0;
+  line-height: 1.5;
+  font-size: 13px;
+}
+.contact-details p:nth-child(2) {
+  grid-column: 1 / -1;
+  border-bottom: 1px solid #edf1ed;
+}
+.contact-details p:nth-child(3),
+.contact-details p:nth-child(4) {
+  border-bottom: 0;
+  padding-bottom: 3px;
+}
+.contact-details p:nth-child(4) {
+  padding-left: 14px;
+  border-left: 1px solid #edf1ed;
+}
+.contact-details strong {
+  margin-bottom: 2px;
+}
+.contact-details .contact-action {
+  padding: 4px 8px;
+  font-size: 10px;
+}
+@media (max-width: 760px) {
+  .contact-section {
+    gap: 18px;
+  }
+  .contact-details {
+    grid-template-columns: 1fr;
+    padding: 13px 17px;
+  }
+  .contact-details p:nth-child(2) {
+    grid-column: auto;
+  }
+  .contact-details p:nth-child(3),
+  .contact-details p:nth-child(4) {
+    border-bottom: 1px solid #edf1ed;
+    padding: 8px 0;
+  }
+  .contact-details p:nth-child(4) {
+    padding-left: 0;
+    border-left: 0;
+    border-bottom: 0;
+  }
+}
 
-/* Objectives section heading alignment */
+/* Header and footer brand lockups. */
+.site-header .brand {
+  max-width: 390px;
+  min-width: 0;
+}
+.site-header .brand > span {
+  min-width: 0;
+  flex: 0 1 auto;
+}
+.site-header .brand strong {
+  white-space: nowrap;
+  word-break: keep-all;
+  overflow-wrap: normal;
+  font-size: clamp(10px, 1vw, 13px);
+  letter-spacing: -.2px;
+}
+.site-header .brand-logo {
+  width: 66px;
+  height: 66px;
+}
+.footer {
+  padding: 20px 7%;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr) auto;
+  gap: clamp(18px, 2.5vw, 32px);
+}
+.footer-brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+.footer-logo {
+  flex: 0 0 76px;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  object-position: center;
+  margin: 0;
+}
+.footer-brand-copy {
+  min-width: 0;
+}
+.footer-brand-copy strong {
+  display: block;
+  font-size: 14px;
+  line-height: 1.4;
+  letter-spacing: .1px;
+}
+.footer-brand-copy p {
+  max-width: none;
+  margin: 4px 0 0;
+  color: #a9bdb2;
+  font-size: 11px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.footer-links {
+  gap: 9px 16px;
+}
+.footer-links a {
+  font-size: 11px;
+}
+.footer > small {
+  max-width: 220px;
+  text-align: right;
+  line-height: 1.6;
+}
+@media (max-width: 760px) {
+  .site-header .brand {
+    max-width: calc(100% - 58px);
+    gap: 8px;
+  }
+  .site-header .brand-logo {
+    width: 54px;
+    height: 54px;
+  }
+  .site-header .brand strong {
+    font-size: clamp(9px, 2.65vw, 11px);
+    line-height: 1.15;
+  }
+  .site-header .brand small {
+    font-size: 9px;
+  }
+  .footer-logo {
+    flex-basis: 68px;
+    width: 68px;
+    height: 68px;
+  }
+  .footer-brand-copy p {
+    white-space: normal;
+  }
+  .footer > small {
+    max-width: none;
+    text-align: left;
+    justify-self: start;
+  }
+}
+
+/* Keep the Objectives heading and introduction centred; retain list readability. */
 #objectives .container > h2,
 #objectives .container > p:first-of-type {
   text-align: center;
