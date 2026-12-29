@@ -2429,3 +2429,47 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     max-width: 280px;
   }
 }
+
+
+/* Final spacing refinement: reduce oversized section gaps consistently. */
+.section {
+  padding-top: clamp(54px, 5.5vw, 76px);
+  padding-bottom: clamp(54px, 5.5vw, 76px);
+}
+.section-heading {
+  margin-bottom: 24px;
+}
+.section-heading:not(.centered) {
+  margin-bottom: 24px;
+}
+#get-involved.section.involvement-section {
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+#get-involved .section-heading {
+  margin-bottom: 14px;
+}
+#get-involved .section-heading h2 {
+  margin-top: 4px;
+}
+#get-involved > .btn {
+  min-height: 44px;
+  padding: 10px 22px;
+}
+@media (max-width: 760px) {
+  .section {
+    padding-top: 46px;
+    padding-bottom: 46px;
+  }
+  .section-heading,
+  .section-heading:not(.centered) {
+    margin-bottom: 20px;
+  }
+  #get-involved.section.involvement-section {
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+  #get-involved .section-heading {
+    margin-bottom: 12px;
+  }
+}
