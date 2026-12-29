@@ -2961,6 +2961,7 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
   #donate .bank-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 460px) {
+  .bank-emblem { flex-basis: 78px; width: 78px; height: 38px; }
   .donation-support-grid { grid-template-columns: 1fr; }
   .donation-support-grid > div { min-height: 0; flex-direction: row; align-items: center; gap: 12px; }
   #donate .bank-details { grid-template-columns: 1fr; }
