@@ -3578,3 +3578,10 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     margin-bottom: 11px !important;
   }
 }
+
+
+/* Objectives section heading alignment */
+#objectives .container > h2,
+#objectives .container > p:first-of-type {
+  text-align: center;
+}
