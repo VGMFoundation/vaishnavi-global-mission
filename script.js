@@ -217,6 +217,35 @@
   }
   loadCmsContent();
 
+  async function loadCentralBranding() {
+    const apiBase = "https://vgmfoundation-api.vaishnaviglobalngo.workers.dev";
+    try {
+      const response = await fetch(apiBase + "/api/public/branding", { cache: "no-cache" });
+      if (!response.ok) return;
+      const data = await response.json();
+      const logoUrl = data.branding && data.branding.logo_url;
+      if (!logoUrl || typeof logoUrl !== "string") return;
+      document.querySelectorAll("[data-vgmf-central-logo]").forEach((logo) => {
+        logo.src = logoUrl;
+      });
+      const favicon = document.getElementById("vgmf-site-favicon");
+      if (favicon) favicon.href = logoUrl;
+      const structuredData = document.querySelector('script[type="application/ld+json"]');
+      if (structuredData) {
+        try {
+          const schema = JSON.parse(structuredData.textContent);
+          schema.logo = logoUrl;
+          structuredData.textContent = JSON.stringify(schema);
+        } catch (error) {}
+      }
+    } catch (error) {
+      // Keep the bundled logo if the branding service is temporarily unavailable.
+    }
+  }
+  loadCentralBranding();
+
+
+
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 
