@@ -3155,3 +3155,11 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Give the Programme Areas introduction enough desktop width to avoid unnecessary wrapping. */
+@media (min-width: 900px) {
+  #programmes > .section-heading.centered {
+    max-width: 1120px;
+  }
+}
