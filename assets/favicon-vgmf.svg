@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <circle cx="256" cy="256" r="244" fill="#0f3944" stroke="#be8f2d" stroke-width="18"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#e7c168" stroke-width="5"/>
+  <g fill="none" stroke="#be8f2d" stroke-width="7" stroke-linecap="round">
+    <path d="M112 185 A166 166 0 0 1 400 185"/>
+    <path d="M112 327 A166 166 0 0 0 400 327"/>
+    <path d="M256 86 V426"/>
+  </g>
+  <text x="256" y="286" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="700" letter-spacing="-5" fill="#ffffff">VGMF</text>
+  <rect x="154" y="356" width="204" height="14" rx="7" fill="#be8f2d"/>
+</svg>
