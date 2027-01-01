@@ -228,20 +228,6 @@
       document.querySelectorAll("[data-vgmf-central-logo]").forEach((logo) => {
         logo.src = logoUrl;
       });
-      const favicon = document.getElementById("vgmf-site-favicon");
-      if (favicon) {
-        favicon.href = logoUrl;
-        const extension = (logoUrl.split("?")[0].match(/\.([a-z0-9]+)$/i) || [])[1]?.toLowerCase();
-        const faviconTypes = {
-          png: "image/png",
-          jpg: "image/jpeg",
-          jpeg: "image/jpeg",
-          webp: "image/webp",
-          svg: "image/svg+xml"
-        };
-        if (faviconTypes[extension]) favicon.type = faviconTypes[extension];
-        else favicon.removeAttribute("type");
-      }
       const structuredData = document.querySelector('script[type="application/ld+json"]');
       if (structuredData) {
         try {
