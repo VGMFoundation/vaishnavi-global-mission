@@ -134,12 +134,13 @@ body.hindi h1,body.hindi h2,body.hindi h3,body.hindi .brand strong{font-family:"
 
 /* Editorial photography for Foundation focus areas */
 .focus-card{padding:0;overflow:hidden}
-.focus-image{display:block;width:100%;height:190px;object-fit:cover;background:#e7eee9}
+.focus-image{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center;background:#e7eee9}
+.focus-photo-credit{display:block;padding:0 21px 12px;color:#7a817a;font-size:10px;line-height:1.4}
 .focus-card-copy{padding:20px 21px 23px}
 .focus-card h3{margin:0 0 9px}
 .focus-card p{line-height:1.65}
-@media(max-width:760px){.focus-image{height:160px}.focus-card-copy{padding:16px}}
-@media(max-width:460px){.focus-image{height:190px}}
+@media(max-width:760px){.focus-image{height:auto;aspect-ratio:3/2}.focus-card-copy{padding:16px}.focus-photo-credit{padding:0 16px 12px}}
+@media(max-width:460px){.focus-image{height:auto;aspect-ratio:3/2}}
 
 
 /* Founder & Director message */
